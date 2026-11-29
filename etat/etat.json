@@ -1872,6 +1872,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP051.mp4"
   },
   "EP052": {
+   "creneau": "2026-12-03T20:00:00+00:00",
    "creneau_prevu": "2026-12-03T20:00:00+00:00",
    "envoye_le": "2026-11-27T03:07:12.068667+00:00",
    "message_id": 172,
@@ -1890,8 +1891,21 @@
     "titre": "Leonida has some serious physics problems 💀 #gta6 #shorts",
     "youtube_description": "Leonida has some serious physics problems.\n\nWhich glitch should Rockstar NEVER patch? Defend it 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b0c845efdca5b4894fb1ed0",
+     "message": "programmé pour 2026-12-03T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b0c845df3fb620256616950",
+     "message": "programmé pour 2026-12-03T20:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b0c845dccd886702825d629",
+     "message": "programmé pour 2026-12-03T20:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "Leonida has some serious physics problems 💀 #gta6 #shorts",
    "valide_le": "2026-11-27T23:00:23.621460+00:00",
