@@ -1581,6 +1581,10 @@
    },
    "rappel": true,
    "statut": "programme",
+   "story": {
+    "id": "6b0c5a23ccd886702811b5bb",
+    "message": "programmé pour 2026-11-29T21:00:00.000Z"
+   },
    "test": false,
    "titre": "GTA 6 chaos you have to see 💀 #gta6 #shorts",
    "valide_le": "2026-11-24T19:50:22.918202+00:00",
