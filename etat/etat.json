@@ -2044,6 +2044,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP056.mp4"
   },
   "EP057": {
+   "creneau": "2026-12-04T20:00:00+00:00",
    "creneau_prevu": "2026-12-04T20:00:00+00:00",
    "envoye_le": "2026-11-30T03:11:50.704397+00:00",
    "message_id": 196,
@@ -2062,8 +2063,21 @@
     "titre": "13 years of development for this 💀 #gta6 #shorts",
     "youtube_description": "13 years of development for this.\n\nWhich glitch should Rockstar NEVER patch? Defend it 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b0dd5efa85b6ee3c5ff6f66",
+     "message": "programmé pour 2026-12-04T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b0dd5eabe4569860bb77b59",
+     "message": "programmé pour 2026-12-04T20:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b0dd5ee60461392b9d56e5a",
+     "message": "programmé pour 2026-12-04T20:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "13 years of development for this 💀 #gta6 #shorts",
    "valide_le": "2026-11-30T06:20:26.067986+00:00",
