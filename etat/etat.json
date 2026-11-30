@@ -8,7 +8,7 @@
  },
  "correctif_instagram": 1,
  "diag_telegram": {
-  "clics_recus": 4,
+  "clics_recus": 0,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -2116,10 +2116,5 @@
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": [
-  491274288,
-  491274289,
-  491274290,
-  491274291
- ]
+ "relais_a_confirmer": []
 }
