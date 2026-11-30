@@ -1917,6 +1917,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP052.mp4"
   },
   "EP053": {
+   "creneau": "2026-12-04T00:00:00+00:00",
    "creneau_prevu": "2026-12-04T00:00:00+00:00",
    "envoye_le": "2026-11-27T03:14:43.480577+00:00",
    "message_id": 175,
@@ -1935,8 +1936,21 @@
     "titre": "GTA 6 is broken in the best way 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 is broken in the best way.\n\nWhat's the first thing you did (or will do) in GTA 6? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b0cbc96ccd88670284081f1",
+     "message": "programmé pour 2026-12-04T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b0cbc92f3fb6202567ba53f",
+     "message": "programmé pour 2026-12-04T00:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b0cbc94f3fb6202567ba9e2",
+     "message": "programmé pour 2026-12-04T00:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "GTA 6 is broken in the best way 💀 #gta6 #shorts",
    "valide_le": "2026-11-27T23:00:24.004070+00:00",
