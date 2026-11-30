@@ -1627,7 +1627,7 @@
     }
    },
    "rappel": true,
-   "statut": "programme",
+   "statut": "publie",
    "story": {
     "id": "6b0c926e7409e3e862afe1b5",
     "message": "programmé pour 2026-11-30T01:00:00.000Z"
