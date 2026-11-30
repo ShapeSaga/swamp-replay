@@ -110,6 +110,7 @@
     "titre": "Wait... isn't Albany in New York? 😳 #GTA6 #KreekCraft #shorts",
     "youtube_description": "#ad · Wait... isn't Albany in New York?\n\n📺 Watch KreekCraft on YouTube and Twitch\n\n🎥 Full credit to @KreekCraft, go support the stream.\n\nWho else is trying this tonight? 👇\n\nBest GTA 6 moments every day. Follow so you don't miss the next one 🐊"
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b0039bf234b6bb6ee92cee0",
@@ -1720,6 +1721,10 @@
     }
    },
    "statut": "programme",
+   "story": {
+    "id": "6b0de3ee55997774a9a297fe",
+    "message": "programmé pour 2026-12-01T01:00:00.000Z"
+   },
    "test": false,
    "titre": "GTA 6 is broken in the best way 💀 #gta6 #shorts",
    "valide_le": "2026-11-24T19:50:23.997932+00:00",
