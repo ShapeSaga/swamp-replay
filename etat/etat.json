@@ -8,7 +8,7 @@
  },
  "correctif_instagram": 1,
  "diag_telegram": {
-  "clics_recus": 0,
+  "clics_recus": 2,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -1720,7 +1720,7 @@
      "message": "programmé pour 2026-12-01T00:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "story": {
     "id": "6b0de3ee55997774a9a297fe",
     "message": "programmé pour 2026-12-01T01:00:00.000Z"
@@ -2089,6 +2089,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP057.mp4"
   },
   "EP058": {
+   "creneau": "2026-12-05T00:00:00+00:00",
    "creneau_prevu": "2026-12-05T00:00:00+00:00",
    "envoye_le": "2026-11-30T03:18:30.678968+00:00",
    "message_id": 199,
@@ -2107,8 +2108,21 @@
     "titre": "GTA 6 glitches caught on stream 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 glitches caught on stream.\n\nHot take: the glitches are the best part of GTA 6. Agree or disagree? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b0e996d5ed03043de8a7f5b",
+     "message": "programmé pour 2026-12-05T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b0e996c11bcced234c7d193",
+     "message": "programmé pour 2026-12-05T00:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b0e996d3bd958f56650ef11",
+     "message": "programmé pour 2026-12-05T00:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "GTA 6 glitches caught on stream 💀 #gta6 #shorts",
    "valide_le": "2026-11-30T06:20:26.420590+00:00",
@@ -2160,9 +2174,10 @@
     "youtube_description": "GTA 6 glitches caught on stream.\n\nRate Rockstar's physics from 1 to 10. Be honest 😂\n\nNew GTA 6 glitches and crazy moments every day."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "GTA 6 glitches caught on stream 💀 #gta6 #shorts",
+   "valide_le": "2026-12-01T09:54:49.867336+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP060.mp4"
   },
   "EP061": {
@@ -2185,13 +2200,17 @@
     "youtube_description": "The funniest GTA 6 bugs so far.\n\nHot take: the glitches are the best part of GTA 6. Agree or disagree? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "The funniest GTA 6 bugs so far 💀 #gta6 #shorts",
+   "valide_le": "2026-12-01T09:54:50.604204+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP061.mp4"
   }
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": []
+ "relais_a_confirmer": [
+  491274292,
+  491274293
+ ]
 }
