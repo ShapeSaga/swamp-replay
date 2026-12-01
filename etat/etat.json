@@ -151,6 +151,7 @@
     "titre": "Chat picked his GTA 6 haircut 😳 #GTA6 #KreekCraft #shorts",
     "youtube_description": "#ad · Chat picked his GTA 6 haircut\n\n📺 Watch KreekCraft on YouTube and Twitch\n\n🎥 Full credit to @KreekCraft, go support the stream.\n\nWho else is trying this tonight? 👇\n\nBest GTA 6 moments every day. Follow so you don't miss the next one 🐊"
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "deplace": "2026-11-21T20:00:00+00:00",
@@ -2027,6 +2028,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP055.mp4"
   },
   "EP056": {
+   "creneau": "2026-12-05T20:00:00+00:00",
    "creneau_prevu": "2026-12-05T20:00:00+00:00",
    "envoye_le": "2026-11-30T03:04:26.987540+00:00",
    "message_id": 193,
@@ -2045,8 +2047,21 @@
     "titre": "GTA 6 glitches caught on stream 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 glitches caught on stream.\n\nTag the friend who would 100% cause this in GTA 6 😂\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b0f275fe5673466dbbf8b42",
+     "message": "programmé pour 2026-12-05T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b0f2759e5673466dbbf86fe",
+     "message": "programmé pour 2026-12-05T20:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b0f275c824b31a28e4083a0",
+     "message": "programmé pour 2026-12-05T20:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "GTA 6 glitches caught on stream 💀 #gta6 #shorts",
    "valide_le": "2026-11-30T06:20:25.389857+00:00",
