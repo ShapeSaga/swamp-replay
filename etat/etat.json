@@ -238,6 +238,7 @@
     "titre": "That's NOT what I meant to do 😳 #GTA6 #KreekCraft #shorts",
     "youtube_description": "#ad · That's NOT what I meant to do\n\n📺 Watch KreekCraft on YouTube and Twitch\n\n🎥 Full credit to @KreekCraft, go support the stream.\n\nBe honest, did you know this? 👇\n\nBest GTA 6 moments every day. Follow so you don't miss the next one 🐊"
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "deplace": "2026-11-22T20:00:00+00:00",
@@ -971,6 +972,7 @@
     "titre": "Leonida has some serious physics problems 💀 #gta6 #shorts",
     "youtube_description": "Leonida has some serious physics problems.\n\nRate this chaos from 1 to 10 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b02bd8cd5eabfb8cc9ae09a",
@@ -2210,6 +2212,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP059.mp4"
   },
   "EP060": {
+   "creneau": "2026-12-06T20:00:00+00:00",
    "creneau_prevu": "2026-12-06T20:00:00+00:00",
    "envoye_le": "2026-11-30T13:36:23.933808+00:00",
    "message_id": 205,
@@ -2228,8 +2231,21 @@
     "titre": "GTA 6 glitches caught on stream 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 glitches caught on stream.\n\nRate Rockstar's physics from 1 to 10. Be honest 😂\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b1078e57a68fe41cb4bf0d3",
+     "message": "programmé pour 2026-12-06T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b1078e0365cb24e847d0e07",
+     "message": "programmé pour 2026-12-06T20:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b1078e37a68fe41cb4beca8",
+     "message": "programmé pour 2026-12-06T20:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "GTA 6 glitches caught on stream 💀 #gta6 #shorts",
    "valide_le": "2026-12-01T09:54:49.867336+00:00",
