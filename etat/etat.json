@@ -1960,6 +1960,10 @@
     }
    },
    "statut": "programme",
+   "story": {
+    "id": "6b11a287615a08b78b428422",
+    "message": "programmé pour 2026-12-03T21:00:00.000Z"
+   },
    "test": false,
    "titre": "Leonida has some serious physics problems 💀 #gta6 #shorts",
    "valide_le": "2026-11-27T23:00:23.621460+00:00",
@@ -2317,6 +2321,7 @@
     "youtube_description": "GTA 6 bugs you have to see.\n\nWhich clip made you laugh the most? First, second, third… go 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "GTA 6 bugs you have to see 💀 #gta6 #shorts",
@@ -2342,6 +2347,7 @@
     "youtube_description": "Rockstar please patch this.\n\nHot take: the glitches are the best part of GTA 6. Agree or disagree? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "Rockstar please patch this 💀 #gta6 #shorts",
@@ -2367,6 +2373,7 @@
     "youtube_description": "13 years of development for this.\n\nRate Rockstar's physics from 1 to 10. Be honest 😂\n\nNew GTA 6 glitches and crazy moments every day."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "13 years of development for this 💀 #gta6 #shorts",
@@ -2392,6 +2399,7 @@
     "youtube_description": "This is why I love GTA 6 glitches.\n\nWhich clip made you laugh the most? First, second, third… go 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "This is why I love GTA 6 glitches 💀 #gta6 #shorts",
