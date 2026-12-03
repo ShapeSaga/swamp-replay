@@ -8,7 +8,7 @@
  },
  "correctif_instagram": 1,
  "diag_telegram": {
-  "clics_recus": 0,
+  "clics_recus": 6,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -2304,6 +2304,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP061.mp4"
   },
   "EP062": {
+   "creneau": "2026-12-07T20:00:00+00:00",
    "creneau_prevu": "2026-12-07T20:00:00+00:00",
    "envoye_le": "2026-12-02T13:17:44.043321+00:00",
    "message_id": 218,
@@ -2322,11 +2323,25 @@
     "titre": "GTA 6 bugs you have to see 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 bugs you have to see.\n\nWhich clip made you laugh the most? First, second, third… go 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b11d3c09c53b7dd64db49e3",
+     "message": "programmé pour 2026-12-07T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b11d3bfd0ba4718109cb932",
+     "message": "programmé pour 2026-12-07T20:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b11d3c08803394762509958",
+     "message": "programmé pour 2026-12-07T20:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "envoye",
+   "statut": "programme",
    "test": false,
    "titre": "GTA 6 bugs you have to see 💀 #gta6 #shorts",
+   "valide_le": "2026-12-03T20:40:28.143244+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP062.mp4"
   },
   "EP063": {
@@ -2350,9 +2365,10 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Rockstar please patch this 💀 #gta6 #shorts",
+   "valide_le": "2026-12-03T20:40:28.868139+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP063.mp4"
   },
   "EP064": {
@@ -2376,9 +2392,10 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "13 years of development for this 💀 #gta6 #shorts",
+   "valide_le": "2026-12-03T20:40:29.266587+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP064.mp4"
   },
   "EP065": {
@@ -2402,9 +2419,10 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "This is why I love GTA 6 glitches 💀 #gta6 #shorts",
+   "valide_le": "2026-12-03T20:40:29.623106+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP065.mp4"
   },
   "EP066": {
@@ -2427,9 +2445,10 @@
     "youtube_description": "GTA 6 is broken in the best way.\n\nWhich clip made you laugh the most? First, second, third… go 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "GTA 6 is broken in the best way 💀 #gta6 #shorts",
+   "valide_le": "2026-12-03T20:40:29.958325+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP066.mp4"
   },
   "EP067": {
@@ -2452,13 +2471,21 @@
     "youtube_description": "GTA 6 glitches that shouldn't exist.\n\nWhich glitch should Rockstar NEVER patch? Defend it 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "GTA 6 glitches that shouldn't exist 💀 #gta6 #shorts",
+   "valide_le": "2026-12-03T20:40:30.295556+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP067.mp4"
   }
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": []
+ "relais_a_confirmer": [
+  491274294,
+  491274295,
+  491274296,
+  491274297,
+  491274298,
+  491274299
+ ]
 }
