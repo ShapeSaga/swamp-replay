@@ -414,6 +414,7 @@
     "titre": "A tractor vs a grandma on a scooter 😳 #GTA6 #KreekCraft #shorts",
     "youtube_description": "#ad · A tractor vs a grandma on a scooter\n\n📺 Watch KreekCraft on YouTube and Twitch\n\n🎥 Full credit to @KreekCraft, go support the stream.\n\nWould you have done the same? 👇\n\nBest GTA 6 moments every day. Follow so you don't miss the next one 🐊"
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "deplace": "2026-11-24T20:00:00+00:00",
@@ -1155,6 +1156,7 @@
     "titre": "GTA 6 glitches that shouldn't exist 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 glitches that shouldn't exist.\n\nRate this chaos from 1 to 10 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b02bd9602479690923d8f45",
@@ -2396,6 +2398,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP063.mp4"
   },
   "EP064": {
+   "creneau": "2026-12-08T20:00:00+00:00",
    "creneau_prevu": "2026-12-08T20:00:00+00:00",
    "envoye_le": "2026-12-02T13:48:15.325775+00:00",
    "message_id": 224,
@@ -2414,9 +2417,22 @@
     "titre": "13 years of development for this 💀 #gta6 #shorts",
     "youtube_description": "13 years of development for this.\n\nRate Rockstar's physics from 1 to 10. Be honest 😂\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b131be0eeb274c85c041c3e",
+     "message": "programmé pour 2026-12-08T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b131bde1925655da3bda742",
+     "message": "programmé pour 2026-12-08T20:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b131bdfd295acd33835fdfc",
+     "message": "programmé pour 2026-12-08T20:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "13 years of development for this 💀 #gta6 #shorts",
    "valide_le": "2026-12-03T20:40:29.266587+00:00",
