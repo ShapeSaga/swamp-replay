@@ -370,6 +370,7 @@
     "titre": "Who's texting me right now? 😳 #GTA6 #KreekCraft #shorts",
     "youtube_description": "#ad · Who's texting me right now?\n\n📺 Watch KreekCraft on YouTube and Twitch\n\n🎥 Full credit to @KreekCraft, go support the stream.\n\nRate this moment from 1 to 10 👇\n\nBest GTA 6 moments every day. Follow so you don't miss the next one 🐊"
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "deplace": "2026-11-24T00:00:00+00:00",
@@ -1109,6 +1110,7 @@
     "titre": "The funniest GTA 6 bugs so far 💀 #gta6 #shorts",
     "youtube_description": "The funniest GTA 6 bugs so far.\n\nDrop the worst bug you found 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b02bd94d864a01105b2c77f",
@@ -2349,6 +2351,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP062.mp4"
   },
   "EP063": {
+   "creneau": "2026-12-08T00:00:00+00:00",
    "creneau_prevu": "2026-12-08T00:00:00+00:00",
    "envoye_le": "2026-12-02T13:33:29.326649+00:00",
    "message_id": 221,
@@ -2367,9 +2370,22 @@
     "titre": "Rockstar please patch this 💀 #gta6 #shorts",
     "youtube_description": "Rockstar please patch this.\n\nHot take: the glitches are the best part of GTA 6. Agree or disagree? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b1202a7a1170022f5a15e9d",
+     "message": "programmé pour 2026-12-08T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b12029f5d26d3b54ce79719",
+     "message": "programmé pour 2026-12-08T00:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b1202a2714919c4a84d344b",
+     "message": "programmé pour 2026-12-08T00:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "Rockstar please patch this 💀 #gta6 #shorts",
    "valide_le": "2026-12-03T20:40:28.868139+00:00",
