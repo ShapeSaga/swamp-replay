@@ -1247,6 +1247,7 @@
     "titre": "Nobody expected these GTA 6 glitches 💀 #gta6 #shorts",
     "youtube_description": "Nobody expected these GTA 6 glitches.\n\nDrop the worst bug you found 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b02bd9b846b0ee907771f86",
@@ -2490,6 +2491,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP065.mp4"
   },
   "EP066": {
+   "creneau": "2026-12-09T20:00:00+00:00",
    "creneau_prevu": "2026-12-09T20:00:00+00:00",
    "envoye_le": "2026-12-03T03:08:36.797861+00:00",
    "message_id": 232,
@@ -2508,8 +2510,21 @@
     "titre": "GTA 6 is broken in the best way 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 is broken in the best way.\n\nWhich clip made you laugh the most? First, second, third… go 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b146d5e917a597feb52817f",
+     "message": "programmé pour 2026-12-09T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b146d5bb4760ec00e0f0296",
+     "message": "programmé pour 2026-12-09T20:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b146d5d917a597feb527f8d",
+     "message": "programmé pour 2026-12-09T20:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "GTA 6 is broken in the best way 💀 #gta6 #shorts",
    "valide_le": "2026-12-03T20:40:29.958325+00:00",
