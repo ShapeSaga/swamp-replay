@@ -2596,7 +2596,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "GTA 6 glitches caught on stream 💀 #gta6 #shorts",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP068.mp4"
@@ -2673,6 +2673,7 @@
     "youtube_description": "Leonida has some serious physics problems.\n\nWhat's the first thing you did (or will do) in GTA 6? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "Leonida has some serious physics problems 💀 #gta6 #shorts",
