@@ -1292,6 +1292,7 @@
     "titre": "GTA 6 chaos you have to see 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 chaos you have to see.\n\nDrop the worst bug you found 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b02bd9ecc364169c143d5f0",
@@ -2535,6 +2536,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP066.mp4"
   },
   "EP067": {
+   "creneau": "2026-12-10T00:00:00+00:00",
    "creneau_prevu": "2026-12-10T00:00:00+00:00",
    "envoye_le": "2026-12-03T03:14:55.322015+00:00",
    "message_id": 235,
@@ -2553,8 +2555,21 @@
     "titre": "GTA 6 glitches that shouldn't exist 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 glitches that shouldn't exist.\n\nWhich glitch should Rockstar NEVER patch? Defend it 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b14a5a61835e1e9e9fae9fb",
+     "message": "programmé pour 2026-12-10T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b14a596b4760ec00e29febb",
+     "message": "programmé pour 2026-12-10T00:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b14a59a917a597feb6e66f0",
+     "message": "programmé pour 2026-12-10T00:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "GTA 6 glitches that shouldn't exist 💀 #gta6 #shorts",
    "valide_le": "2026-12-03T20:40:30.295556+00:00",
