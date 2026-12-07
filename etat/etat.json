@@ -2378,6 +2378,10 @@
    },
    "rappel": true,
    "statut": "programme",
+   "story": {
+    "id": "6b16e646b0836c702c075730",
+    "message": "programmé pour 2026-12-07T21:00:00.000Z"
+   },
    "test": false,
    "titre": "GTA 6 bugs you have to see 💀 #gta6 #shorts",
    "valide_le": "2026-12-03T20:40:28.143244+00:00",
