@@ -8,7 +8,7 @@
  },
  "correctif_instagram": 1,
  "diag_telegram": {
-  "clics_recus": 0,
+  "clics_recus": 6,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -2711,12 +2711,14 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Leonida has some serious physics problems 💀 #gta6 #shorts",
+   "valide_le": "2026-12-07T07:00:22.724516+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP072.mp4"
   },
   "EP073": {
+   "creneau": "2026-12-10T20:00:00+00:00",
    "creneau_prevu": "2026-12-10T20:00:00+00:00",
    "envoye_le": "2026-12-06T03:22:11.941786+00:00",
    "message_id": 267,
@@ -2735,14 +2737,29 @@
     "titre": "Rockstar please patch this 💀 #gta6 #shorts",
     "youtube_description": "Rockstar please patch this.\n\nWhat should the next compilation be: police chases, ragdoll fails, car physics, NPC chaos? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b16599c85735df213a1218c",
+     "message": "programmé pour 2026-12-10T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b165992a5bed0ae3e476915",
+     "message": "programmé pour 2026-12-10T20:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b16599766486dea50acc296",
+     "message": "programmé pour 2026-12-10T20:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "envoye",
+   "statut": "programme",
    "test": false,
    "titre": "Rockstar please patch this 💀 #gta6 #shorts",
+   "valide_le": "2026-12-07T07:00:22.403481+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP073.mp4"
   },
   "EP074": {
+   "creneau": "2026-12-11T00:00:00+00:00",
    "creneau_prevu": "2026-12-11T00:00:00+00:00",
    "envoye_le": "2026-12-06T13:12:34.976340+00:00",
    "message_id": 270,
@@ -2761,10 +2778,24 @@
     "titre": "GTA 6 is broken in the best way 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 is broken in the best way.\n\nHot take: the glitches are the best part of GTA 6. Agree or disagree? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
-   "statut": "envoye",
+   "programme": {
+    "instagram": {
+     "id": "6b1659a4a5bed0ae3e479037",
+     "message": "programmé pour 2026-12-11T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b16599f34ef1bbed7085e06",
+     "message": "programmé pour 2026-12-11T00:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b1659a166486dea50acdae1",
+     "message": "programmé pour 2026-12-11T00:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "GTA 6 is broken in the best way 💀 #gta6 #shorts",
+   "valide_le": "2026-12-07T07:00:22.040158+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP074.mp4"
   },
   "EP075": {
@@ -2787,9 +2818,10 @@
     "youtube_description": "The funniest GTA 6 bugs so far.\n\nWhich glitch should Rockstar NEVER patch? Defend it 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "The funniest GTA 6 bugs so far 💀 #gta6 #shorts",
+   "valide_le": "2026-12-07T07:00:21.670930+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP075.mp4"
   },
   "EP076": {
@@ -2812,9 +2844,10 @@
     "youtube_description": "GTA 6 is broken in the best way.\n\nWhat should the next compilation be: police chases, ragdoll fails, car physics, NPC chaos? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "GTA 6 is broken in the best way 💀 #gta6 #shorts",
+   "valide_le": "2026-12-07T07:00:21.289504+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP076.mp4"
   },
   "EP077": {
@@ -2837,13 +2870,21 @@
     "youtube_description": "The funniest GTA 6 bugs so far.\n\nWhich clip made you laugh the most? First, second, third… go 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "The funniest GTA 6 bugs so far 💀 #gta6 #shorts",
+   "valide_le": "2026-12-07T07:00:20.550481+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP077.mp4"
   }
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": []
+ "relais_a_confirmer": [
+  491274300,
+  491274301,
+  491274302,
+  491274303,
+  491274304,
+  491274305
+ ]
 }
