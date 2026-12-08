@@ -2472,6 +2472,10 @@
    },
    "rappel": true,
    "statut": "programme",
+   "story": {
+    "id": "6b185a61e80204c959e9533a",
+    "message": "programmé pour 2026-12-08T21:00:00.000Z"
+   },
    "test": false,
    "titre": "13 years of development for this 💀 #gta6 #shorts",
    "valide_le": "2026-12-03T20:40:29.266587+00:00",
@@ -2922,6 +2926,7 @@
     "youtube_description": "This is why I love GTA 6 glitches.\n\nRate Rockstar's physics from 1 to 10. Be honest 😂\n\nNew GTA 6 glitches and crazy moments every day."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "This is why I love GTA 6 glitches 💀 #gta6 #shorts",
@@ -2947,6 +2952,7 @@
     "youtube_description": "Leonida has some serious physics problems.\n\nWhat's the first thing you did (or will do) in GTA 6? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "Leonida has some serious physics problems 💀 #gta6 #shorts",
