@@ -2472,7 +2472,7 @@
     }
    },
    "rappel": true,
-   "statut": "programme",
+   "statut": "publie",
    "story": {
     "id": "6b185a61e80204c959e9533a",
     "message": "programmé pour 2026-12-08T21:00:00.000Z"
