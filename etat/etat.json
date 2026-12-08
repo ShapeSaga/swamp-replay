@@ -2047,6 +2047,7 @@
     "titre": "The funniest GTA 6 bugs so far 💀 #gta6 #shorts",
     "youtube_description": "The funniest GTA 6 bugs so far.\n\nHot take: the glitches are the best part of GTA 6. Agree or disagree? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {},
    "rappel": true,
    "statut": "expire",
@@ -2073,6 +2074,7 @@
     "titre": "GTA 6 bugs that made streamers lose it 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 bugs that made streamers lose it.\n\nHot take: the glitches are the best part of GTA 6. Agree or disagree? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {},
    "rappel": true,
    "statut": "expire",
@@ -2424,7 +2426,7 @@
     }
    },
    "rappel": true,
-   "statut": "programme",
+   "statut": "publie",
    "story": {
     "id": "6b173afc03949e410af86506",
     "message": "programmé pour 2026-12-08T01:00:00.000Z"
