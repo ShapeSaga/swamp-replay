@@ -1,6 +1,7 @@
 {
  "alertes": {
   "decale-EP011": "2026-11-21T01:40:11.174452+00:00",
+  "file-instagram": "2026-12-09T20:00:31.853016+00:00",
   "pub-EP011-youtube": "2026-11-21T01:40:12.840173+00:00",
   "replan-EP005-youtube": "2026-11-21T16:25:06.085532+00:00",
   "replan-EP007-youtube": "2026-11-21T01:40:08.412328+00:00",
@@ -1608,6 +1609,7 @@
     "titre": "GTA 6 chaos you have to see 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 chaos you have to see.\n\nDrop the worst bug you found 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b073e6137bb564f6765aceb",
@@ -2879,6 +2881,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP075.mp4"
   },
   "EP076": {
+   "creneau": "2026-12-13T20:00:00+00:00",
    "creneau_prevu": "2026-12-13T20:00:00+00:00",
    "envoye_le": "2026-12-07T03:08:53.129421+00:00",
    "message_id": 276,
@@ -2897,7 +2900,16 @@
     "titre": "GTA 6 is broken in the best way 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 is broken in the best way.\n\nWhat should the next compilation be: police chases, ragdoll fails, car physics, NPC chaos? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
+   "programme": {
+    "tiktok": {
+     "id": "6b19b35c533368ab73540c21",
+     "message": "programmé pour 2026-12-13T20:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b19b35e0fc1e806a475a995",
+     "message": "programmé pour 2026-12-13T20:00:00.000Z"
+    }
+   },
    "statut": "valide",
    "test": false,
    "titre": "GTA 6 is broken in the best way 💀 #gta6 #shorts",
