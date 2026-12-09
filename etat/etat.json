@@ -2901,6 +2901,10 @@
     "youtube_description": "GTA 6 is broken in the best way.\n\nWhat should the next compilation be: police chases, ragdoll fails, car physics, NPC chaos? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
    "programme": {
+    "instagram": {
+     "id": "6b19b5abb612582ec31e9c19",
+     "message": "programmé pour 2026-12-13T20:00:00.000Z"
+    },
     "tiktok": {
      "id": "6b19b35c533368ab73540c21",
      "message": "programmé pour 2026-12-13T20:00:00.000Z"
@@ -2910,7 +2914,7 @@
      "message": "programmé pour 2026-12-13T20:00:00.000Z"
     }
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "GTA 6 is broken in the best way 💀 #gta6 #shorts",
    "valide_le": "2026-12-07T07:00:21.289504+00:00",
