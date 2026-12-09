@@ -4,7 +4,7 @@
   "pub-EP011-youtube": "2026-11-21T01:40:12.840173+00:00",
   "replan-EP005-youtube": "2026-11-21T16:25:06.085532+00:00",
   "replan-EP007-youtube": "2026-11-21T01:40:08.412328+00:00",
-  "stock-bas": "2026-12-02T11:00:25.239941+00:00"
+  "stock-bas": "2026-12-09T04:57:23.876092+00:00"
  },
  "correctif_instagram": 1,
  "diag_telegram": {
@@ -1563,6 +1563,7 @@
     "titre": "GTA 6 glitches caught on stream 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 glitches caught on stream.\n\nWhich one got you? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b06251da8becebb7745ae54",
@@ -2517,7 +2518,7 @@
     }
    },
    "rappel": true,
-   "statut": "programme",
+   "statut": "publie",
    "story": {
     "id": "6b186ff1f9df6c0f0aa44cc2",
     "message": "programmé pour 2026-12-09T01:00:00.000Z"
@@ -2834,6 +2835,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP074.mp4"
   },
   "EP075": {
+   "creneau": "2026-12-13T00:00:00+00:00",
    "creneau_prevu": "2026-12-13T00:00:00+00:00",
    "envoye_le": "2026-12-06T13:21:02.376370+00:00",
    "message_id": 273,
@@ -2852,8 +2854,21 @@
     "titre": "The funniest GTA 6 bugs so far 💀 #gta6 #shorts",
     "youtube_description": "The funniest GTA 6 bugs so far.\n\nWhich glitch should Rockstar NEVER patch? Defend it 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b18dfb603621d50716b780d",
+     "message": "programmé pour 2026-12-13T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b18dfb403621d50716b7753",
+     "message": "programmé pour 2026-12-13T00:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b18dfb594ff6218564079f0",
+     "message": "programmé pour 2026-12-13T00:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "The funniest GTA 6 bugs so far 💀 #gta6 #shorts",
    "valide_le": "2026-12-07T07:00:21.670930+00:00",
