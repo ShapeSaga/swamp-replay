@@ -4,11 +4,11 @@
   "pub-EP011-youtube": "2026-11-21T01:40:12.840173+00:00",
   "replan-EP005-youtube": "2026-11-21T16:25:06.085532+00:00",
   "replan-EP007-youtube": "2026-11-21T01:40:08.412328+00:00",
-  "stock-bas": "2026-12-09T04:57:23.876092+00:00"
+  "stock-bas": "2026-12-09T18:10:44.982109+00:00"
  },
  "correctif_instagram": 1,
  "diag_telegram": {
-  "clics_recus": 0,
+  "clics_recus": 2,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -2563,6 +2563,10 @@
     }
    },
    "statut": "programme",
+   "story": {
+    "id": "6b1999a75232f4ddc2aecff7",
+    "message": "programmé pour 2026-12-09T21:00:00.000Z"
+   },
    "test": false,
    "titre": "GTA 6 is broken in the best way 💀 #gta6 #shorts",
    "valide_le": "2026-12-03T20:40:29.958325+00:00",
@@ -2941,6 +2945,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP077.mp4"
   },
   "EP078": {
+   "creneau": "2026-12-12T00:00:00+00:00",
    "creneau_prevu": "2026-12-12T00:00:00+00:00",
    "envoye_le": "2026-12-07T13:15:31.678871+00:00",
    "message_id": 286,
@@ -2959,11 +2964,25 @@
     "titre": "This is why I love GTA 6 glitches 💀 #gta6 #shorts",
     "youtube_description": "This is why I love GTA 6 glitches.\n\nRate Rockstar's physics from 1 to 10. Be honest 😂\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b1999a9c66f35512b162a83",
+     "message": "programmé pour 2026-12-12T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b1999a8af1bf3a80fb48371",
+     "message": "programmé pour 2026-12-12T00:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b1999a8c66f35512b162a1a",
+     "message": "programmé pour 2026-12-12T00:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "envoye",
+   "statut": "programme",
    "test": false,
    "titre": "This is why I love GTA 6 glitches 💀 #gta6 #shorts",
+   "valide_le": "2026-12-09T18:10:44.655698+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP078.mp4"
   },
   "EP079": {
@@ -2987,13 +3006,17 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Leonida has some serious physics problems 💀 #gta6 #shorts",
+   "valide_le": "2026-12-09T18:10:44.243261+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP079.mp4"
   }
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": []
+ "relais_a_confirmer": [
+  491274306,
+  491274307
+ ]
 }
