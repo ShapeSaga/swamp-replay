@@ -1656,6 +1656,7 @@
     "titre": "GTA 6 physics are something else 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 physics are something else.\n\nDrop the worst bug you found 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b07769ab8e2338b8573aa34",
@@ -3008,6 +3009,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP078.mp4"
   },
   "EP079": {
+   "creneau": "2026-12-14T00:00:00+00:00",
    "creneau_prevu": "2026-12-14T00:00:00+00:00",
    "envoye_le": "2026-12-07T13:22:32.549100+00:00",
    "message_id": 289,
@@ -3026,7 +3028,16 @@
     "titre": "Leonida has some serious physics problems 💀 #gta6 #shorts",
     "youtube_description": "Leonida has some serious physics problems.\n\nWhat's the first thing you did (or will do) in GTA 6? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
+   "programme": {
+    "tiktok": {
+     "id": "6b19eba2e0c82bff34fbeb86",
+     "message": "programmé pour 2026-12-14T00:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b19eba5e63d8e6a1bcd261f",
+     "message": "programmé pour 2026-12-14T00:00:00.000Z"
+    }
+   },
    "rappel": true,
    "statut": "valide",
    "test": false,
