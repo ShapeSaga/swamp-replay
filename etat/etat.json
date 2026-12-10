@@ -2802,6 +2802,10 @@
    },
    "rappel": true,
    "statut": "programme",
+   "story": {
+    "id": "6b1aea4bcec301559f604148",
+    "message": "programmé pour 2026-12-10T21:00:00.000Z"
+   },
    "test": false,
    "titre": "Rockstar please patch this 💀 #gta6 #shorts",
    "valide_le": "2026-12-07T07:00:22.403481+00:00",
