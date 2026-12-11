@@ -2847,7 +2847,7 @@
      "message": "programmé pour 2026-12-11T00:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "story": {
     "id": "6b1b12eb699ba699247c30d3",
     "message": "programmé pour 2026-12-11T01:00:00.000Z"
@@ -3183,6 +3183,7 @@
     "youtube_description": "GTA 6 moments nobody expected.\n\nFound a crazier glitch in your game? Tell us what happened, the best ones get featured 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "GTA 6 moments nobody expected 💀 #gta6 #shorts",
@@ -3208,6 +3209,7 @@
     "youtube_description": "Rockstar please patch this.\n\nWhat's the first thing you did (or will do) in GTA 6? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "Rockstar please patch this 💀 #gta6 #shorts",
