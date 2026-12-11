@@ -5,7 +5,7 @@
   "pub-EP011-youtube": "2026-11-21T01:40:12.840173+00:00",
   "replan-EP005-youtube": "2026-11-21T16:25:06.085532+00:00",
   "replan-EP007-youtube": "2026-11-21T01:40:08.412328+00:00",
-  "stock-bas": "2026-12-09T18:10:44.982109+00:00",
+  "stock-bas": "2026-12-11T18:40:16.783248+00:00",
   "story-EP067": "2026-12-09T21:00:22.165364+00:00"
  },
  "correctif_instagram": 1,
@@ -3084,7 +3084,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "GTA 6 physics are something else 💀 #gta6 #shorts",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP080.mp4"
