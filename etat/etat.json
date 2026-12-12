@@ -2765,6 +2765,10 @@
    },
    "rappel": true,
    "statut": "programme",
+   "story": {
+    "id": "6b1d7da9e4127730e172420c",
+    "message": "programmé pour 2026-12-12T21:00:00.000Z"
+   },
    "test": false,
    "titre": "Leonida has some serious physics problems 💀 #gta6 #shorts",
    "valide_le": "2026-12-07T07:00:22.724516+00:00",
