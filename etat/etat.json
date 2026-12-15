@@ -1,5 +1,9 @@
 {
  "alertes": {
+  "abandon-EP095-youtube": "2026-12-15T20:30:20.811743+00:00",
+  "abandon-EP097-youtube": "2026-12-15T20:30:21.866941+00:00",
+  "abandon-EP100-youtube": "2026-12-15T20:30:23.349007+00:00",
+  "abandon-EP102-youtube": "2026-12-15T20:30:24.371176+00:00",
   "decale-EP011": "2026-11-21T01:40:11.174452+00:00",
   "file-instagram": "2026-12-09T20:00:31.853016+00:00",
   "pub-EP011-youtube": "2026-11-21T01:40:12.840173+00:00",
@@ -3495,6 +3499,9 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP094.mp4"
   },
   "EP095": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2026-12-18T20:00:00+00:00",
    "creneau_prevu": "2026-12-18T20:00:00+00:00",
    "envoye_le": "2026-12-14T03:19:54.051219+00:00",
@@ -3526,9 +3533,9 @@
    },
    "rappel": true,
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "Leonida is pure chaos 💀 #gta6 #shorts",
    "valide_le": "2026-12-15T20:10:34.609626+00:00",
@@ -3576,6 +3583,9 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP096.mp4"
   },
   "EP097": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2026-12-17T00:00:00+00:00",
    "creneau_prevu": null,
    "envoye_le": "2026-12-14T13:10:51.166215+00:00",
@@ -3607,9 +3617,9 @@
    },
    "rappel": true,
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "GTA 6 moments nobody expected 💀 #gta6 #shorts",
    "valide_le": "2026-12-15T20:10:33.836261+00:00",
@@ -3698,6 +3708,9 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP099.mp4"
   },
   "EP100": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2026-12-19T20:00:00+00:00",
    "creneau_prevu": "2026-12-19T20:00:00+00:00",
    "envoye_le": "2026-12-14T13:45:58.449475+00:00",
@@ -3729,9 +3742,9 @@
    },
    "rappel": true,
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "GTA 6 moments nobody expected 💀 #gta6 #shorts",
    "valide_le": "2026-12-15T20:10:32.558655+00:00",
@@ -3778,6 +3791,9 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP101.mp4"
   },
   "EP102": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2026-12-16T20:00:00+00:00",
    "creneau_prevu": "2026-12-16T20:00:00+00:00",
    "envoye_le": "2026-12-15T03:58:48.748692+00:00",
@@ -3808,9 +3824,9 @@
     }
    },
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "Leonida is pure chaos 💀 #gta6 #shorts",
    "valide_le": "2026-12-15T20:10:31.533085+00:00",
