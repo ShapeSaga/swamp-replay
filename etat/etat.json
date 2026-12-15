@@ -2205,6 +2205,7 @@
     "titre": "GTA 6 glitches caught on stream 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 glitches caught on stream.\n\nHot take: the glitches are the best part of GTA 6. Agree or disagree? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b0e996d5ed03043de8a7f5b",
@@ -3530,7 +3531,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP097.mp4"
   },
   "EP098": {
-   "creneau_prevu": "2026-12-15T00:00:00+00:00",
+   "creneau_prevu": null,
    "envoye_le": "2026-12-14T13:21:56.708211+00:00",
    "message_id": 383,
    "meta": {
