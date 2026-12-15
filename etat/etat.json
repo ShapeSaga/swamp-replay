@@ -3,6 +3,10 @@
   "decale-EP011": "2026-11-21T01:40:11.174452+00:00",
   "file-instagram": "2026-12-09T20:00:31.853016+00:00",
   "pub-EP011-youtube": "2026-11-21T01:40:12.840173+00:00",
+  "pub-EP095-youtube": "2026-12-15T20:10:44.127830+00:00",
+  "pub-EP097-youtube": "2026-12-15T20:10:49.769886+00:00",
+  "pub-EP100-youtube": "2026-12-15T20:10:58.176125+00:00",
+  "pub-EP102-youtube": "2026-12-15T20:11:04.048723+00:00",
   "replan-EP005-youtube": "2026-11-21T16:25:06.085532+00:00",
   "replan-EP007-youtube": "2026-11-21T01:40:08.412328+00:00",
   "stock-bas": "2026-12-15T19:10:27.549961+00:00",
@@ -10,7 +14,7 @@
  },
  "correctif_instagram": 1,
  "diag_telegram": {
-  "clics_recus": 0,
+  "clics_recus": 11,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -3409,6 +3413,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP092.mp4"
   },
   "EP093": {
+   "creneau": "2026-12-17T20:00:00+00:00",
    "creneau_prevu": "2026-12-17T20:00:00+00:00",
    "envoye_le": "2026-12-14T03:08:08.010225+00:00",
    "message_id": 361,
@@ -3427,14 +3432,29 @@
     "titre": "Only in GTA 6 💀 #gta6 #shorts",
     "youtube_description": "Only in GTA 6.\n\nRate Rockstar's physics from 1 to 10. Be honest 😂\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b219ebfc91e8ca822435b8c",
+     "message": "programmé pour 2026-12-17T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b219ebd62f2d14a9bfe88e8",
+     "message": "programmé pour 2026-12-17T20:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b219ebd9f30ec2de90a6284",
+     "message": "programmé pour 2026-12-17T20:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "envoye",
+   "statut": "programme",
    "test": false,
    "titre": "Only in GTA 6 💀 #gta6 #shorts",
+   "valide_le": "2026-12-15T20:10:35.368284+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP093.mp4"
   },
   "EP094": {
+   "creneau": "2026-12-18T00:00:00+00:00",
    "creneau_prevu": "2026-12-18T00:00:00+00:00",
    "envoye_le": "2026-12-14T03:15:14.855361+00:00",
    "message_id": 364,
@@ -3453,14 +3473,29 @@
     "titre": "GTA 6 glitches caught on stream 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 glitches caught on stream.\n\nWhich glitch should Rockstar NEVER patch? Defend it 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b219ec24a64895771ed171b",
+     "message": "programmé pour 2026-12-18T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b219ec04a64895771ed1575",
+     "message": "programmé pour 2026-12-18T00:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b219ec14a64895771ed1711",
+     "message": "programmé pour 2026-12-18T00:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "envoye",
+   "statut": "programme",
    "test": false,
    "titre": "GTA 6 glitches caught on stream 💀 #gta6 #shorts",
+   "valide_le": "2026-12-15T20:10:34.993574+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP094.mp4"
   },
   "EP095": {
+   "creneau": "2026-12-18T20:00:00+00:00",
    "creneau_prevu": "2026-12-18T20:00:00+00:00",
    "envoye_le": "2026-12-14T03:19:54.051219+00:00",
    "message_id": 367,
@@ -3479,14 +3514,28 @@
     "titre": "Leonida is pure chaos 💀 #gta6 #shorts",
     "youtube_description": "Leonida is pure chaos.\n\nWhat's the first thing you did (or will do) in GTA 6? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b219ec4c91e8ca822435e2d",
+     "message": "programmé pour 2026-12-18T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b219ec39f30ec2de90a6462",
+     "message": "programmé pour 2026-12-18T20:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "envoye",
+   "refus": {
+    "youtube": 1
+   },
+   "statut": "valide",
    "test": false,
    "titre": "Leonida is pure chaos 💀 #gta6 #shorts",
+   "valide_le": "2026-12-15T20:10:34.609626+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP095.mp4"
   },
   "EP096": {
+   "creneau": "2026-12-19T00:00:00+00:00",
    "creneau_prevu": "2026-12-19T00:00:00+00:00",
    "envoye_le": "2026-12-14T03:26:35.961183+00:00",
    "message_id": 370,
@@ -3505,14 +3554,29 @@
     "titre": "Leonida has some serious physics problems 💀 #gta6 #shorts",
     "youtube_description": "Leonida has some serious physics problems.\n\nWhat should the next compilation be: police chases, ragdoll fails, car physics, NPC chaos? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b219ec7653045a6cdc465a8",
+     "message": "programmé pour 2026-12-19T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b219ec59f30ec2de90a6467",
+     "message": "programmé pour 2026-12-19T00:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b219ec662f2d14a9bfe8f03",
+     "message": "programmé pour 2026-12-19T00:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "envoye",
+   "statut": "programme",
    "test": false,
    "titre": "Leonida has some serious physics problems 💀 #gta6 #shorts",
+   "valide_le": "2026-12-15T20:10:34.229818+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP096.mp4"
   },
   "EP097": {
+   "creneau": "2026-12-17T00:00:00+00:00",
    "creneau_prevu": null,
    "envoye_le": "2026-12-14T13:10:51.166215+00:00",
    "message_id": 379,
@@ -3531,14 +3595,28 @@
     "titre": "GTA 6 moments nobody expected 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 moments nobody expected.\n\nHot take: the glitches are the best part of GTA 6. Agree or disagree? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b219ecac91e8ca82243602c",
+     "message": "programmé pour 2026-12-17T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b219ec862f2d14a9bfe8f98",
+     "message": "programmé pour 2026-12-17T00:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "envoye",
+   "refus": {
+    "youtube": 1
+   },
+   "statut": "valide",
    "test": false,
    "titre": "GTA 6 moments nobody expected 💀 #gta6 #shorts",
+   "valide_le": "2026-12-15T20:10:33.836261+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP097.mp4"
   },
   "EP098": {
+   "creneau": "2026-12-20T20:00:00+00:00",
    "creneau_prevu": null,
    "envoye_le": "2026-12-14T13:21:56.708211+00:00",
    "message_id": 383,
@@ -3557,14 +3635,29 @@
     "titre": "Rockstar please patch this 💀 #gta6 #shorts",
     "youtube_description": "Rockstar please patch this.\n\nWhat's the first thing you did (or will do) in GTA 6? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b219ecd62f2d14a9bfe9369",
+     "message": "programmé pour 2026-12-20T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b219ecbc91e8ca822436030",
+     "message": "programmé pour 2026-12-20T20:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b219ecc62f2d14a9bfe9196",
+     "message": "programmé pour 2026-12-20T20:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "envoye",
+   "statut": "programme",
    "test": false,
    "titre": "Rockstar please patch this 💀 #gta6 #shorts",
+   "valide_le": "2026-12-15T20:10:33.297970+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP098.mp4"
   },
   "EP099": {
+   "creneau": "2026-12-21T00:00:00+00:00",
    "creneau_prevu": null,
    "envoye_le": "2026-12-14T13:33:43.005081+00:00",
    "message_id": 386,
@@ -3583,14 +3676,29 @@
     "titre": "GTA 6 glitches caught on stream 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 glitches caught on stream.\n\nWhich clip made you laugh the most? First, second, third… go 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b219ed062f2d14a9bfe9376",
+     "message": "programmé pour 2026-12-21T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b219ece62f2d14a9bfe936d",
+     "message": "programmé pour 2026-12-21T00:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b219ecf5356aafa3720446d",
+     "message": "programmé pour 2026-12-21T00:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "envoye",
+   "statut": "programme",
    "test": false,
    "titre": "GTA 6 glitches caught on stream 💀 #gta6 #shorts",
+   "valide_le": "2026-12-15T20:10:32.919704+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP099.mp4"
   },
   "EP100": {
+   "creneau": "2026-12-19T20:00:00+00:00",
    "creneau_prevu": "2026-12-19T20:00:00+00:00",
    "envoye_le": "2026-12-14T13:45:58.449475+00:00",
    "message_id": 389,
@@ -3609,14 +3717,28 @@
     "titre": "GTA 6 moments nobody expected 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 moments nobody expected.\n\nWhich glitch should Rockstar NEVER patch? Defend it 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b219ed25356aafa37204471",
+     "message": "programmé pour 2026-12-19T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b219ed162f2d14a9bfe9378",
+     "message": "programmé pour 2026-12-19T20:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "envoye",
+   "refus": {
+    "youtube": 1
+   },
+   "statut": "valide",
    "test": false,
    "titre": "GTA 6 moments nobody expected 💀 #gta6 #shorts",
+   "valide_le": "2026-12-15T20:10:32.558655+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP100.mp4"
   },
   "EP101": {
+   "creneau": "2026-12-16T00:00:00+00:00",
    "creneau_prevu": "2026-12-16T00:00:00+00:00",
    "envoye_le": "2026-12-15T03:29:05.517483+00:00",
    "message_id": 399,
@@ -3635,13 +3757,28 @@
     "titre": "GTA 6 is broken in the best way 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 is broken in the best way.\n\nRate Rockstar's physics from 1 to 10. Be honest 😂\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
-   "statut": "envoye",
+   "programme": {
+    "instagram": {
+     "id": "6b219ed5653045a6cdc4693a",
+     "message": "programmé pour 2026-12-16T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b219ed35356aafa3720498e",
+     "message": "programmé pour 2026-12-16T00:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b219ed44a64895771ed1b61",
+     "message": "programmé pour 2026-12-16T00:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "GTA 6 is broken in the best way 💀 #gta6 #shorts",
+   "valide_le": "2026-12-15T20:10:32.011792+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP101.mp4"
   },
   "EP102": {
+   "creneau": "2026-12-16T20:00:00+00:00",
    "creneau_prevu": "2026-12-16T20:00:00+00:00",
    "envoye_le": "2026-12-15T03:58:48.748692+00:00",
    "message_id": 402,
@@ -3660,10 +3797,23 @@
     "titre": "Leonida is pure chaos 💀 #gta6 #shorts",
     "youtube_description": "Leonida is pure chaos.\n\nFound a crazier glitch in your game? Tell us what happened, the best ones get featured 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
-   "statut": "envoye",
+   "programme": {
+    "instagram": {
+     "id": "6b219ed89f30ec2de90a6c21",
+     "message": "programmé pour 2026-12-16T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b219ed64a64895771ed1b8b",
+     "message": "programmé pour 2026-12-16T20:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
+   "statut": "valide",
    "test": false,
    "titre": "Leonida is pure chaos 💀 #gta6 #shorts",
+   "valide_le": "2026-12-15T20:10:31.533085+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP102.mp4"
   },
   "EP103": {
@@ -3686,13 +3836,26 @@
     "youtube_description": "GTA 6 bugs that made streamers lose it.\n\nWhich glitch should Rockstar NEVER patch? Defend it 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "GTA 6 bugs that made streamers lose it 💀 #gta6 #shorts",
+   "valide_le": "2026-12-15T20:10:30.663609+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP103.mp4"
   }
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": []
+ "relais_a_confirmer": [
+  491274308,
+  491274309,
+  491274310,
+  491274311,
+  491274312,
+  491274313,
+  491274314,
+  491274317,
+  491274318,
+  491274319,
+  491274320
+ ]
 }
