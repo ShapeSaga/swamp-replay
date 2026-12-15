@@ -14,7 +14,7 @@
  },
  "correctif_instagram": 1,
  "diag_telegram": {
-  "clics_recus": 11,
+  "clics_recus": 0,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -3526,7 +3526,7 @@
    },
    "rappel": true,
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
    "test": false,
@@ -3607,7 +3607,7 @@
    },
    "rappel": true,
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
    "test": false,
@@ -3729,7 +3729,7 @@
    },
    "rappel": true,
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
    "test": false,
@@ -3808,7 +3808,7 @@
     }
    },
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
    "test": false,
@@ -3845,17 +3845,5 @@
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": [
-  491274308,
-  491274309,
-  491274310,
-  491274311,
-  491274312,
-  491274313,
-  491274314,
-  491274317,
-  491274318,
-  491274319,
-  491274320
- ]
+ "relais_a_confirmer": []
 }
