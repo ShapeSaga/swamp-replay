@@ -3858,9 +3858,18 @@
     "titre": "GTA 6 bugs that made streamers lose it 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 bugs that made streamers lose it.\n\nWhich glitch should Rockstar NEVER patch? Defend it 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b21d6edfbbb7bedbc9937a3",
+     "message": "programmé pour 2026-12-20T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b21d6eb912e91d3ba457a44",
+     "message": "programmé pour 2026-12-20T00:00:00.000Z"
+    }
+   },
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
    "test": false,
