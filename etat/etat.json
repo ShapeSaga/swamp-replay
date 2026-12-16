@@ -18,7 +18,8 @@
   "replan-EP007-youtube": "2026-11-21T01:40:08.412328+00:00",
   "stock-bas": "2026-12-15T19:10:27.549961+00:00",
   "story-EP067": "2026-12-09T21:00:22.165364+00:00",
-  "story-EP101": "2026-12-15T21:00:33.966904+00:00"
+  "story-EP101": "2026-12-15T21:00:33.966904+00:00",
+  "story-EP102": "2026-12-16T17:00:49.486328+00:00"
  },
  "correctif_instagram": 1,
  "diag_telegram": {
@@ -3834,6 +3835,7 @@
     "youtube": 3
    },
    "statut": "programme",
+   "story_refus": 1,
    "test": false,
    "titre": "Leonida is pure chaos 💀 #gta6 #shorts",
    "valide_le": "2026-12-15T20:10:31.533085+00:00",
