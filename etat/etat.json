@@ -5,12 +5,14 @@
   "abandon-EP100-youtube": "2026-12-15T20:30:23.349007+00:00",
   "abandon-EP102-youtube": "2026-12-15T20:30:24.371176+00:00",
   "decale-EP011": "2026-11-21T01:40:11.174452+00:00",
-  "file-instagram": "2026-12-09T20:00:31.853016+00:00",
+  "file-instagram": "2026-12-16T00:00:34.692024+00:00",
+  "file-tiktok": "2026-12-16T00:00:28.794414+00:00",
   "pub-EP011-youtube": "2026-11-21T01:40:12.840173+00:00",
   "pub-EP095-youtube": "2026-12-15T20:10:44.127830+00:00",
   "pub-EP097-youtube": "2026-12-15T20:10:49.769886+00:00",
   "pub-EP100-youtube": "2026-12-15T20:10:58.176125+00:00",
   "pub-EP102-youtube": "2026-12-15T20:11:04.048723+00:00",
+  "pub-EP103-youtube": "2026-12-16T00:00:33.818613+00:00",
   "replan-EP005-youtube": "2026-11-21T16:25:06.085532+00:00",
   "replan-EP007-youtube": "2026-11-21T01:40:08.412328+00:00",
   "stock-bas": "2026-12-15T19:10:27.549961+00:00",
@@ -2260,6 +2262,7 @@
     "titre": "GTA 6 physics are something else 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 physics are something else.\n\nWhich clip made you laugh the most? First, second, third… go 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b0f5f9c4d8d8b8a73489b48",
@@ -3836,6 +3839,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP102.mp4"
   },
   "EP103": {
+   "creneau": "2026-12-20T00:00:00+00:00",
    "creneau_prevu": "2026-12-20T00:00:00+00:00",
    "envoye_le": "2026-12-15T04:07:58.742599+00:00",
    "message_id": 405,
@@ -3855,6 +3859,9 @@
     "youtube_description": "GTA 6 bugs that made streamers lose it.\n\nWhich glitch should Rockstar NEVER patch? Defend it 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
    "programme": {},
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
    "test": false,
    "titre": "GTA 6 bugs that made streamers lose it 💀 #gta6 #shorts",
