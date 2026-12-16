@@ -3835,7 +3835,8 @@
     "youtube": 3
    },
    "statut": "programme",
-   "story_refus": 2,
+   "story_abandon": true,
+   "story_refus": 3,
    "test": false,
    "titre": "Leonida is pure chaos 💀 #gta6 #shorts",
    "valide_le": "2026-12-15T20:10:31.533085+00:00",
