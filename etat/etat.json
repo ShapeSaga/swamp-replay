@@ -14,6 +14,7 @@
   "pub-EP100-youtube": "2026-12-15T20:10:58.176125+00:00",
   "pub-EP102-youtube": "2026-12-15T20:11:04.048723+00:00",
   "pub-EP103-youtube": "2026-12-16T00:00:33.818613+00:00",
+  "pub-EP104-youtube": "2026-12-17T23:30:20.764392+00:00",
   "replan-EP005-youtube": "2026-11-21T16:25:06.085532+00:00",
   "replan-EP007-youtube": "2026-11-21T01:40:08.412328+00:00",
   "stock-bas": "2026-12-15T19:10:27.549961+00:00",
@@ -23,7 +24,7 @@
  },
  "correctif_instagram": 1,
  "diag_telegram": {
-  "clics_recus": 0,
+  "clics_recus": 6,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -3900,6 +3901,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP103.mp4"
   },
   "EP104": {
+   "creneau": "2026-12-21T20:00:00+00:00",
    "creneau_prevu": "2026-12-21T20:00:00+00:00",
    "envoye_le": "2026-12-16T03:08:38.976798+00:00",
    "message_id": 440,
@@ -3918,11 +3920,24 @@
     "titre": "Only in GTA 6 💀 #gta6 #shorts",
     "youtube_description": "Only in GTA 6.\n\nFound a crazier glitch in your game? Tell us what happened, the best ones get featured 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b24708dfe56bf747cd388b9",
+     "message": "programmé pour 2026-12-21T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b24708b51188606e6fcb497",
+     "message": "programmé pour 2026-12-21T20:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "envoye",
+   "refus": {
+    "youtube": 1
+   },
+   "statut": "valide",
    "test": false,
    "titre": "Only in GTA 6 💀 #gta6 #shorts",
+   "valide_le": "2026-12-17T23:30:18.209199+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP104.mp4"
   },
   "EP105": {
@@ -3946,9 +3961,10 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "GTA 6 glitches that shouldn't exist 💀 #gta6 #shorts",
+   "valide_le": "2026-12-17T23:30:17.974064+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP105.mp4"
   },
   "EP106": {
@@ -3972,9 +3988,10 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Leonida is pure chaos 💀 #gta6 #shorts",
+   "valide_le": "2026-12-17T23:30:17.737632+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP106.mp4"
   },
   "EP107": {
@@ -3998,9 +4015,10 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "GTA 6 physics are something else 💀 #gta6 #shorts",
+   "valide_le": "2026-12-17T23:30:17.519123+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP107.mp4"
   },
   "EP108": {
@@ -4023,9 +4041,10 @@
     "youtube_description": "GTA 6 bugs that made streamers lose it.\n\nWhat's the first thing you did (or will do) in GTA 6? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "GTA 6 bugs that made streamers lose it 💀 #gta6 #shorts",
+   "valide_le": "2026-12-17T23:30:17.285366+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP108.mp4"
   },
   "EP109": {
@@ -4048,13 +4067,21 @@
     "youtube_description": "Only in GTA 6.\n\nWhat's the first thing you did (or will do) in GTA 6? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
    "programme": {},
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "Only in GTA 6 💀 #gta6 #shorts",
+   "valide_le": "2026-12-17T23:30:16.715411+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP109.mp4"
   }
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": []
+ "relais_a_confirmer": [
+  491274321,
+  491274322,
+  491274323,
+  491274324,
+  491274325,
+  491274326
+ ]
 }
