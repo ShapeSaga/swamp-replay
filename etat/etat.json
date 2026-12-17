@@ -5,6 +5,7 @@
   "abandon-EP100-youtube": "2026-12-15T20:30:23.349007+00:00",
   "abandon-EP102-youtube": "2026-12-15T20:30:24.371176+00:00",
   "abandon-EP103-youtube": "2026-12-16T00:20:24.482847+00:00",
+  "abandon-EP104-youtube": "2026-12-17T23:50:18.564175+00:00",
   "decale-EP011": "2026-11-21T01:40:11.174452+00:00",
   "file-instagram": "2026-12-16T00:00:34.692024+00:00",
   "file-tiktok": "2026-12-16T00:00:28.794414+00:00",
@@ -3901,6 +3902,9 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP103.mp4"
   },
   "EP104": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2026-12-21T20:00:00+00:00",
    "creneau_prevu": "2026-12-21T20:00:00+00:00",
    "envoye_le": "2026-12-16T03:08:38.976798+00:00",
@@ -3932,9 +3936,9 @@
    },
    "rappel": true,
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "Only in GTA 6 💀 #gta6 #shorts",
    "valide_le": "2026-12-17T23:30:18.209199+00:00",
