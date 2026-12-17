@@ -24,7 +24,7 @@
  },
  "correctif_instagram": 1,
  "diag_telegram": {
-  "clics_recus": 6,
+  "clics_recus": 0,
   "mode": "réceptionniste"
  },
  "episodes": {
@@ -3932,7 +3932,7 @@
    },
    "rappel": true,
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
    "test": false,
@@ -4076,12 +4076,5 @@
  },
  "offset": 0,
  "pause": false,
- "relais_a_confirmer": [
-  491274321,
-  491274322,
-  491274323,
-  491274324,
-  491274325,
-  491274326
- ]
+ "relais_a_confirmer": []
 }
