@@ -3460,6 +3460,10 @@
    },
    "rappel": true,
    "statut": "programme",
+   "story": {
+    "id": "6b24152a53793a103a3b45dc",
+    "message": "programmé pour 2026-12-17T21:00:00.000Z"
+   },
    "test": false,
    "titre": "Only in GTA 6 💀 #gta6 #shorts",
    "valide_le": "2026-12-15T20:10:35.368284+00:00",
