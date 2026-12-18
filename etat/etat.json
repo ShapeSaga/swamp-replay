@@ -6,6 +6,7 @@
   "abandon-EP102-youtube": "2026-12-15T20:30:24.371176+00:00",
   "abandon-EP103-youtube": "2026-12-16T00:20:24.482847+00:00",
   "abandon-EP104-youtube": "2026-12-17T23:50:18.564175+00:00",
+  "abandon-EP106-youtube": "2026-12-18T20:20:18.753238+00:00",
   "decale-EP011": "2026-11-21T01:40:11.174452+00:00",
   "file-instagram": "2026-12-16T00:00:34.692024+00:00",
   "file-tiktok": "2026-12-16T00:00:28.794414+00:00",
@@ -3994,6 +3995,9 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP105.mp4"
   },
   "EP106": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2026-12-22T20:00:00+00:00",
    "creneau_prevu": "2026-12-22T20:00:00+00:00",
    "envoye_le": "2026-12-16T03:20:45.736746+00:00",
@@ -4026,9 +4030,9 @@
    "rappel": true,
    "refus": {
     "instagram": 1,
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "Leonida is pure chaos 💀 #gta6 #shorts",
    "valide_le": "2026-12-17T23:30:17.737632+00:00",
