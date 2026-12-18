@@ -16,6 +16,8 @@
   "pub-EP102-youtube": "2026-12-15T20:11:04.048723+00:00",
   "pub-EP103-youtube": "2026-12-16T00:00:33.818613+00:00",
   "pub-EP104-youtube": "2026-12-17T23:30:20.764392+00:00",
+  "pub-EP106-instagram": "2026-12-18T20:00:37.229955+00:00",
+  "pub-EP106-youtube": "2026-12-18T20:00:35.792216+00:00",
   "replan-EP005-youtube": "2026-11-21T16:25:06.085532+00:00",
   "replan-EP007-youtube": "2026-11-21T01:40:08.412328+00:00",
   "stock-bas": "2026-12-15T19:10:27.549961+00:00",
@@ -2493,6 +2495,7 @@
     "titre": "13 years of development for this 💀 #gta6 #shorts",
     "youtube_description": "13 years of development for this.\n\nRate Rockstar's physics from 1 to 10. Be honest 😂\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b131be0eeb274c85c041c3e",
@@ -3991,6 +3994,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP105.mp4"
   },
   "EP106": {
+   "creneau": "2026-12-22T20:00:00+00:00",
    "creneau_prevu": "2026-12-22T20:00:00+00:00",
    "envoye_le": "2026-12-16T03:20:45.736746+00:00",
    "message_id": 446,
@@ -4009,8 +4013,17 @@
     "titre": "Leonida is pure chaos 💀 #gta6 #shorts",
     "youtube_description": "Leonida is pure chaos.\n\nHot take: the glitches are the best part of GTA 6. Agree or disagree? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
+   "programme": {
+    "tiktok": {
+     "id": "6b2590e154df89886e5c673e",
+     "message": "programmé pour 2026-12-22T20:00:00.000Z"
+    }
+   },
    "rappel": true,
+   "refus": {
+    "instagram": 1,
+    "youtube": 1
+   },
    "statut": "valide",
    "test": false,
    "titre": "Leonida is pure chaos 💀 #gta6 #shorts",
