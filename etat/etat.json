@@ -7,6 +7,7 @@
   "abandon-EP103-youtube": "2026-12-16T00:20:24.482847+00:00",
   "abandon-EP104-youtube": "2026-12-17T23:50:18.564175+00:00",
   "abandon-EP106-youtube": "2026-12-18T20:20:18.753238+00:00",
+  "abandon-EP108-youtube": "2026-12-19T20:19:41.643118+00:00",
   "decale-EP011": "2026-11-21T01:40:11.174452+00:00",
   "file-instagram": "2026-12-16T00:00:34.692024+00:00",
   "file-tiktok": "2026-12-16T00:00:28.794414+00:00",
@@ -4095,6 +4096,9 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP107.mp4"
   },
   "EP108": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2026-12-23T20:00:00+00:00",
    "creneau_prevu": "2026-12-23T20:00:00+00:00",
    "envoye_le": "2026-12-17T03:11:28.837308+00:00",
@@ -4125,9 +4129,9 @@
     }
    },
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "GTA 6 bugs that made streamers lose it 💀 #gta6 #shorts",
    "valide_le": "2026-12-17T23:30:17.285366+00:00",
