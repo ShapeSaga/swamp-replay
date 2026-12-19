@@ -19,6 +19,7 @@
   "pub-EP104-youtube": "2026-12-17T23:30:20.764392+00:00",
   "pub-EP106-instagram": "2026-12-18T20:00:37.229955+00:00",
   "pub-EP106-youtube": "2026-12-18T20:00:35.792216+00:00",
+  "pub-EP108-youtube": "2026-12-19T20:00:27.005914+00:00",
   "replan-EP005-youtube": "2026-11-21T16:25:06.085532+00:00",
   "replan-EP007-youtube": "2026-11-21T01:40:08.412328+00:00",
   "stock-bas": "2026-12-15T19:10:27.549961+00:00",
@@ -2588,6 +2589,7 @@
     "titre": "GTA 6 is broken in the best way 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 is broken in the best way.\n\nWhich clip made you laugh the most? First, second, third… go 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b146d5e917a597feb52817f",
@@ -4093,6 +4095,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP107.mp4"
   },
   "EP108": {
+   "creneau": "2026-12-23T20:00:00+00:00",
    "creneau_prevu": "2026-12-23T20:00:00+00:00",
    "envoye_le": "2026-12-17T03:11:28.837308+00:00",
    "message_id": 454,
@@ -4111,7 +4114,19 @@
     "titre": "GTA 6 bugs that made streamers lose it 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 bugs that made streamers lose it.\n\nWhat's the first thing you did (or will do) in GTA 6? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b26e25dcdca2b4c2a35daa7",
+     "message": "programmé pour 2026-12-23T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b26e256c7a6e541bde76dfd",
+     "message": "programmé pour 2026-12-23T20:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
    "test": false,
    "titre": "GTA 6 bugs that made streamers lose it 💀 #gta6 #shorts",
