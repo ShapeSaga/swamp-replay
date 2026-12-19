@@ -4156,6 +4156,7 @@
     "youtube_description": "This is why I love GTA 6 glitches.\n\nWhat's the first thing you did (or will do) in GTA 6? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "This is why I love GTA 6 glitches 💀 #gta6 #shorts",
@@ -4185,6 +4186,31 @@
    "test": false,
    "titre": "The funniest GTA 6 bugs so far 💀 #gta6 #shorts",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP111.mp4"
+  },
+  "EP112": {
+   "creneau_prevu": "2026-12-25T20:00:00+00:00",
+   "envoye_le": "2026-12-19T03:10:03.209882+00:00",
+   "message_id": 479,
+   "meta": {
+    "hashtags": [
+     "#gta6",
+     "#gtavi",
+     "#glitch",
+     "#gaming",
+     "#shorts"
+    ],
+    "id": "EP112",
+    "legende": "GTA 6 chaos you have to see 💀\n\nWhat's the first thing you did (or will do) in GTA 6? 👇\n\nNew GTA 6 glitches and crazy moments every day. Follow so you don't miss the next one 🐊",
+    "miniature_s": 1.0,
+    "test": false,
+    "titre": "GTA 6 chaos you have to see 💀 #gta6 #shorts",
+    "youtube_description": "GTA 6 chaos you have to see.\n\nWhat's the first thing you did (or will do) in GTA 6? 👇\n\nNew GTA 6 glitches and crazy moments every day."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "GTA 6 chaos you have to see 💀 #gta6 #shorts",
+   "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP112.mp4"
   }
  },
  "offset": 0,
