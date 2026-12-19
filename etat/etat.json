@@ -2542,6 +2542,7 @@
     "titre": "This is why I love GTA 6 glitches 💀 #gta6 #shorts",
     "youtube_description": "This is why I love GTA 6 glitches.\n\nWhich clip made you laugh the most? First, second, third… go 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b13542aa9e9f3efc0e45cda",
@@ -4043,6 +4044,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP106.mp4"
   },
   "EP107": {
+   "creneau": "2026-12-23T00:00:00+00:00",
    "creneau_prevu": "2026-12-23T00:00:00+00:00",
    "envoye_le": "2026-12-16T03:28:30.445659+00:00",
    "message_id": 449,
@@ -4061,9 +4063,22 @@
     "titre": "GTA 6 physics are something else 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 physics are something else.\n\nTag the friend who would 100% cause this in GTA 6 😂\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b25c920f769fff1151592cf",
+     "message": "programmé pour 2026-12-23T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b25c918f769fff115158d02",
+     "message": "programmé pour 2026-12-23T00:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b25c91d2b6ec5ec49492f03",
+     "message": "programmé pour 2026-12-23T00:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "GTA 6 physics are something else 💀 #gta6 #shorts",
    "valide_le": "2026-12-17T23:30:17.519123+00:00",
