@@ -4396,6 +4396,7 @@
     "youtube_description": "Leonida is pure chaos.\n\nFound a crazier glitch in your game? Tell us what happened, the best ones get featured 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "Leonida is pure chaos 💀 #gta6 #shorts",
@@ -4450,6 +4451,31 @@
    "test": false,
    "titre": "GTA 6 is broken in the best way 💀 #gta6 #shorts",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP120.mp4"
+  },
+  "EP121": {
+   "creneau_prevu": "2026-12-27T20:00:00+00:00",
+   "envoye_le": "2026-12-21T13:28:56.906648+00:00",
+   "message_id": 524,
+   "meta": {
+    "hashtags": [
+     "#gta6",
+     "#gtavi",
+     "#glitch",
+     "#gaming",
+     "#shorts"
+    ],
+    "id": "EP121",
+    "legende": "GTA 6 bugs you have to see 💀\n\nWhich clip made you laugh the most? First, second, third… go 👇\n\nNew GTA 6 glitches and crazy moments every day. Follow so you don't miss the next one 🐊",
+    "miniature_s": 1.0,
+    "test": false,
+    "titre": "GTA 6 bugs you have to see 💀 #gta6 #shorts",
+    "youtube_description": "GTA 6 bugs you have to see.\n\nWhich clip made you laugh the most? First, second, third… go 👇\n\nNew GTA 6 glitches and crazy moments every day."
+   },
+   "programme": {},
+   "statut": "envoye",
+   "test": false,
+   "titre": "GTA 6 bugs you have to see 💀 #gta6 #shorts",
+   "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP121.mp4"
   }
  },
  "offset": 0,
