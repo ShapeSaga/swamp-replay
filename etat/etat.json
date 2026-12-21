@@ -23,7 +23,7 @@
   "pub-EP108-youtube": "2026-12-19T20:00:27.005914+00:00",
   "replan-EP005-youtube": "2026-11-21T16:25:06.085532+00:00",
   "replan-EP007-youtube": "2026-11-21T01:40:08.412328+00:00",
-  "stock-bas": "2026-12-20T03:10:14.600333+00:00",
+  "stock-bas": "2026-12-21T03:20:16.848509+00:00",
   "story-EP067": "2026-12-09T21:00:22.165364+00:00",
   "story-EP101": "2026-12-15T21:00:33.966904+00:00",
   "story-EP102": "2026-12-16T17:00:49.486328+00:00"
@@ -4267,7 +4267,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "GTA 6 chaos you have to see 💀 #gta6 #shorts",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP112.mp4"
@@ -4293,7 +4293,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "The funniest GTA 6 bugs so far 💀 #gta6 #shorts",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP113.mp4"
@@ -4318,6 +4318,7 @@
     "youtube_description": "Leonida has some serious physics problems.\n\nWhich clip made you laugh the most? First, second, third… go 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "Leonida has some serious physics problems 💀 #gta6 #shorts",
