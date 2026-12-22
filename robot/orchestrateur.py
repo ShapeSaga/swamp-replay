@@ -189,6 +189,15 @@ class Orchestrateur:
         except Exception:  # noqa: BLE001
             log.warning("Légende Telegram non modifiée pour %s", cle)
 
+    def validation_auto(self, fiche: dict) -> bool:
+        """Demande de Chahine (23/12) : une vraie vidéo n'attend plus de ✅. Les TESTS se valident toujours à la main."""
+        return bool(self.conf["validation"].get("automatique")) and not fiche.get("test")
+
+    def valider_auto(self, cle: str, fiche: dict) -> None:
+        fiche["statut"] = VALIDE
+        fiche["valide_le"] = self.maintenant().isoformat()
+        self.marquer(fiche, cle, "✅ VALIDÉ AUTOMATIQUEMENT")
+
     def commande(self, action: str) -> None:
         if action == "pause":
             self.etat.donnees["pause"] = True
@@ -221,11 +230,13 @@ class Orchestrateur:
                          f"en panne ?). Premier créneau vide : {planning.en_clair(libres[0], cad)}.")
         if cad.get("jours_avance") and libres and a_envoyer:
             n = min(len(libres), len(a_envoyer))
+            auto = self.conf["validation"].get("automatique")
             self.bot.envoyer_message(
-                f"🗓️ <b>{n} vidéo(s) à valider</b> : {planning.en_clair(libres[0], cad)}"
+                f"🗓️ <b>{n} vidéo(s) {'validée(s) automatiquement' if auto else 'à valider'}</b> : {planning.en_clair(libres[0], cad)}"
                 + (f" → {planning.en_clair(libres[n - 1], cad)}" if n > 1 else "")
                 + f".\nIl reste {len(libres)} créneau(x) libre(s) sur les {cad['jours_avance']} prochains jours ; "
-                "les suivantes arrivent dans la foulée. ✅ = publiée à son heure, ❌ = remplacée.")
+                "les suivantes arrivent dans la foulée. "
+                + ("Rien à faire : chacune sera publiée à son heure." if auto else "✅ = publiée à son heure, ❌ = remplacée."))
         attente = sum(1 for f in self.etat.episodes.values() if f["statut"] == ENVOYE)
         place = self.conf["validation"]["max_en_attente"] - attente
         for ep in self.episodes_prets():
@@ -256,10 +267,8 @@ class Orchestrateur:
             if prevu:
                 fiche["creneau_prevu"] = prevu.astimezone(timezone.utc).isoformat()
             self.etat.episodes[ep["id"]] = fiche          # enregistré AVANT la suite : jamais renvoyé en double
-            if self.conf["validation"].get("automatique") and not ep.get("test"):
-                fiche["statut"] = VALIDE                  # Swamp Replay : clips vérifiés sur le PC avant dépôt (20/11)
-                fiche["valide_le"] = self.maintenant().isoformat()
-                self.marquer(fiche, ep["id"], "✅ VALIDÉ AUTOMATIQUEMENT")
+            if self.validation_auto(fiche):
+                self.valider_auto(ep["id"], fiche)
             place -= 1
             for envoi in (lambda: self.bot.envoyer_message(self.fiche(ep), reponse_a=mid),
                           lambda: self.bot.envoyer_photo(ep["_fichier"].with_name(ep["id"] + "_couverture.jpg"),
@@ -281,8 +290,11 @@ class Orchestrateur:
             quand = "aucune (test : brouillon Buffer seulement)"
         else:
             quand = planning.en_clair(ep["_prevu"], self.conf["cadence"]) + " (heure de Paris) — tu as 48 h pour valider (après l’heure, elle part au créneau libre suivant)"
+        statut = "en attente de ton ✅ ou ❌"
+        if self.validation_auto(ep):
+            quand, statut = quand.split(" — tu as")[0], "validé automatiquement, rien à faire"
         s = ep.get("sondage") or {}
-        lignes = [f"📋 <b>{echapper(ep['id'])}</b> — statut : en attente de ton ✅ ou ❌",
+        lignes = [f"📋 <b>{echapper(ep['id'])}</b> — statut : {statut}",
                   f"📅 Publication prévue : {echapper(quand)}",
                   "📱 Réseaux : " + ", ".join(NOMS[p] for p in self.conf["publication"]["plateformes"]),
                   f"🎬 Titre YouTube : {echapper(ep.get('titre', ''))}"]
@@ -297,6 +309,9 @@ class Orchestrateur:
         v = self.conf["validation"]
         for cle, f in self.etat.episodes.items():
             if f["statut"] != ENVOYE:
+                continue
+            if self.validation_auto(f):                 # vidéos déjà envoyées et encore en attente d'un ✅
+                self.valider_auto(cle, f)
                 continue
             age = self.maintenant() - datetime.fromisoformat(f["envoye_le"])
             if age > timedelta(hours=v["delai_heures"]):

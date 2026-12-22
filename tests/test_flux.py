@@ -6,7 +6,7 @@ from datetime import datetime, timezone
 import pytest
 
 from robot import reseau
-from robot.config import Secrets, charger_config
+from robot.config import Secrets
 from robot.etat import BROUILLON, ENVOYE, PROGRAMME, Etat
 from robot.orchestrateur import Orchestrateur
 
@@ -79,7 +79,10 @@ def monde(tmp_path):
     s = FauxSession()
     sec = Secrets("tok", "42", "cle-buffer-123", "ghp_xxxxxx", "ShapeSaga/shape-saga")
     maintenant = [datetime(2026, 10, 20, 8, 0, tzinfo=timezone.utc)]
-    o = Orchestrateur(config=charger_config(), secrets=sec, etat=Etat(tmp_path / "etat.json"), session=s,
+    from robot.config import charger_config            # version « validation manuelle » (conftest.py)
+    conf = charger_config()
+    conf["cadence"]["creneaux"] = ["12:00", "20:00"]   # heures supposées par ces tests
+    o = Orchestrateur(config=conf, secrets=sec, etat=Etat(tmp_path / "etat.json"), session=s,
                       maintenant=lambda: maintenant[0], dossier_episodes=eps)
     return o, s
 
