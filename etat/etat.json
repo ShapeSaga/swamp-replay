@@ -4425,6 +4425,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP117.mp4"
   },
   "EP119": {
+   "creneau": "2026-12-25T20:00:00+00:00",
    "creneau_prevu": "2026-12-25T20:00:00+00:00",
    "envoye_le": "2026-12-21T13:12:24.700657+00:00",
    "message_id": 516,
@@ -4443,14 +4444,29 @@
     "titre": "Only in GTA 6 💀 #gta6 #shorts",
     "youtube_description": "Only in GTA 6.\n\nWhich clip made you laugh the most? First, second, third… go 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b2b03f0a7f3c175859d1d23",
+     "message": "programmé pour 2026-12-25T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2b03ef26d3a0dbe5492926",
+     "message": "programmé pour 2026-12-25T20:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b2b03efa30292cd832d7db9",
+     "message": "programmé pour 2026-12-25T20:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "envoye",
+   "statut": "programme",
    "test": false,
    "titre": "Only in GTA 6 💀 #gta6 #shorts",
+   "valide_le": "2026-12-22T23:12:45.018784+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP119.mp4"
   },
   "EP120": {
+   "creneau": "2026-12-26T00:00:00+00:00",
    "creneau_prevu": "2026-12-26T00:00:00+00:00",
    "envoye_le": "2026-12-21T13:18:01.615860+00:00",
    "message_id": 520,
@@ -4469,11 +4485,25 @@
     "titre": "GTA 6 is broken in the best way 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 is broken in the best way.\n\nFound a crazier glitch in your game? Tell us what happened, the best ones get featured 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b2b03f2a7f3c175859d1d29",
+     "message": "programmé pour 2026-12-26T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2b03f1a7f3c175859d1d25",
+     "message": "programmé pour 2026-12-26T00:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b2b03f226d3a0dbe549292c",
+     "message": "programmé pour 2026-12-26T00:00:00.000Z"
+    }
+   },
    "rappel": true,
-   "statut": "envoye",
+   "statut": "programme",
    "test": false,
    "titre": "GTA 6 is broken in the best way 💀 #gta6 #shorts",
+   "valide_le": "2026-12-22T23:12:45.456556+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP120.mp4"
   },
   "EP121": {
@@ -4497,9 +4527,10 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "GTA 6 bugs you have to see 💀 #gta6 #shorts",
+   "valide_le": "2026-12-22T23:12:45.624991+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP121.mp4"
   },
   "EP122": {
@@ -4523,9 +4554,10 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "valide",
    "test": false,
    "titre": "13 years of development for this 💀 #gta6 #shorts",
+   "valide_le": "2026-12-22T23:12:45.785672+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP122.mp4"
   }
  },
