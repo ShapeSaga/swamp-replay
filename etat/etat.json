@@ -4125,6 +4125,10 @@
    },
    "rappel": true,
    "statut": "programme",
+   "story": {
+    "id": "6b2ae4fc0e2d6912eca68e2b",
+    "message": "programmé pour 2026-12-23T01:00:00.000Z"
+   },
    "test": false,
    "titre": "GTA 6 physics are something else 💀 #gta6 #shorts",
    "valide_le": "2026-12-17T23:30:17.519123+00:00",
