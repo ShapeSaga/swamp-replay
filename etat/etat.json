@@ -23,7 +23,7 @@
   "pub-EP108-youtube": "2026-12-19T20:00:27.005914+00:00",
   "replan-EP005-youtube": "2026-11-21T16:25:06.085532+00:00",
   "replan-EP007-youtube": "2026-11-21T01:40:08.412328+00:00",
-  "stock-bas": "2026-12-22T03:25:37.449795+00:00",
+  "stock-bas": "2026-12-22T17:40:11.042278+00:00",
   "story-EP067": "2026-12-09T21:00:22.165364+00:00",
   "story-EP101": "2026-12-15T21:00:33.966904+00:00",
   "story-EP102": "2026-12-16T17:00:49.486328+00:00"
@@ -3310,6 +3310,7 @@
     "titre": "GTA 6 physics are something else 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 physics are something else.\n\nWhat should the next compilation be: police chases, ragdoll fails, car physics, NPC chaos? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {},
    "rappel": true,
    "statut": "expire",
@@ -3336,6 +3337,7 @@
     "titre": "The most insane GTA 6 moments so far 💀 #gta6 #shorts",
     "youtube_description": "The most insane GTA 6 moments so far.\n\nWhat should the next compilation be: police chases, ragdoll fails, car physics, NPC chaos? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {},
    "rappel": true,
    "statut": "expire",
@@ -3362,6 +3364,7 @@
     "titre": "Only in GTA 6 💀 #gta6 #shorts",
     "youtube_description": "Only in GTA 6.\n\nWhat's the first thing you did (or will do) in GTA 6? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {},
    "rappel": true,
    "statut": "expire",
@@ -4076,6 +4079,10 @@
     "youtube": 3
    },
    "statut": "programme",
+   "story": {
+    "id": "6b2ab5fcfa9d6c9e049672c4",
+    "message": "programmé pour 2026-12-22T21:00:00.000Z"
+   },
    "test": false,
    "titre": "Leonida is pure chaos 💀 #gta6 #shorts",
    "valide_le": "2026-12-17T23:30:17.737632+00:00",
@@ -4381,7 +4388,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "GTA 6 chaos you have to see 💀 #gta6 #shorts",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP116.mp4"
@@ -4407,7 +4414,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "Leonida is pure chaos 💀 #gta6 #shorts",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP117.mp4"
@@ -4432,6 +4439,7 @@
     "youtube_description": "Only in GTA 6.\n\nWhich clip made you laugh the most? First, second, third… go 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "Only in GTA 6 💀 #gta6 #shorts",
@@ -4457,6 +4465,7 @@
     "youtube_description": "GTA 6 is broken in the best way.\n\nFound a crazier glitch in your game? Tell us what happened, the best ones get featured 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "GTA 6 is broken in the best way 💀 #gta6 #shorts",
@@ -4482,6 +4491,7 @@
     "youtube_description": "GTA 6 bugs you have to see.\n\nWhich clip made you laugh the most? First, second, third… go 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "GTA 6 bugs you have to see 💀 #gta6 #shorts",
@@ -4507,6 +4517,7 @@
     "youtube_description": "13 years of development for this.\n\nTag the friend who would 100% cause this in GTA 6 😂\n\nNew GTA 6 glitches and crazy moments every day."
    },
    "programme": {},
+   "rappel": true,
    "statut": "envoye",
    "test": false,
    "titre": "13 years of development for this 💀 #gta6 #shorts",
