@@ -23,7 +23,7 @@
   "pub-EP108-youtube": "2026-12-19T20:00:27.005914+00:00",
   "replan-EP005-youtube": "2026-11-21T16:25:06.085532+00:00",
   "replan-EP007-youtube": "2026-11-21T01:40:08.412328+00:00",
-  "stock-bas": "2026-12-21T03:20:16.848509+00:00",
+  "stock-bas": "2026-12-22T03:25:37.449795+00:00",
   "story-EP067": "2026-12-09T21:00:22.165364+00:00",
   "story-EP101": "2026-12-15T21:00:33.966904+00:00",
   "story-EP102": "2026-12-16T17:00:49.486328+00:00"
@@ -4027,7 +4027,7 @@
     }
    },
    "rappel": true,
-   "statut": "programme",
+   "statut": "publie",
    "story": {
     "id": "6b29936fde49ca2bc5f485f5",
     "message": "programmé pour 2026-12-22T01:00:00.000Z"
@@ -4329,7 +4329,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "Leonida has some serious physics problems 💀 #gta6 #shorts",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP114.mp4"
@@ -4355,7 +4355,7 @@
    },
    "programme": {},
    "rappel": true,
-   "statut": "envoye",
+   "statut": "expire",
    "test": false,
    "titre": "The most insane GTA 6 moments so far 💀 #gta6 #shorts",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP115.mp4"
