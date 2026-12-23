@@ -8,6 +8,7 @@
   "abandon-EP104-youtube": "2026-12-17T23:50:18.564175+00:00",
   "abandon-EP106-youtube": "2026-12-18T20:20:18.753238+00:00",
   "abandon-EP108-youtube": "2026-12-19T20:19:41.643118+00:00",
+  "abandon-EP121-youtube": "2026-12-23T20:20:19.319822+00:00",
   "abandon-EP123-youtube": "2026-12-23T03:15:05.927170+00:00",
   "abandon-EP124-youtube": "2026-12-23T03:20:54.255355+00:00",
   "abandon-EP125-youtube": "2026-12-23T03:30:25.545605+00:00",
@@ -4523,6 +4524,9 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP120.mp4"
   },
   "EP121": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2026-12-27T20:00:00+00:00",
    "creneau_prevu": "2026-12-27T20:00:00+00:00",
    "envoye_le": "2026-12-21T13:28:56.906648+00:00",
@@ -4554,9 +4558,9 @@
    },
    "rappel": true,
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "GTA 6 bugs you have to see 💀 #gta6 #shorts",
    "valide_le": "2026-12-22T23:12:45.624991+00:00",
