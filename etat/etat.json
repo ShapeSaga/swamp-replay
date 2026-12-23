@@ -8,6 +8,7 @@
   "abandon-EP104-youtube": "2026-12-17T23:50:18.564175+00:00",
   "abandon-EP106-youtube": "2026-12-18T20:20:18.753238+00:00",
   "abandon-EP108-youtube": "2026-12-19T20:19:41.643118+00:00",
+  "abandon-EP123-youtube": "2026-12-23T03:15:05.927170+00:00",
   "decale-EP011": "2026-11-21T01:40:11.174452+00:00",
   "file-instagram": "2026-12-16T00:00:34.692024+00:00",
   "file-tiktok": "2026-12-16T00:00:28.794414+00:00",
@@ -22,6 +23,7 @@
   "pub-EP106-youtube": "2026-12-18T20:00:35.792216+00:00",
   "pub-EP108-youtube": "2026-12-19T20:00:27.005914+00:00",
   "pub-EP123-youtube": "2026-12-23T03:08:39.189898+00:00",
+  "pub-EP124-youtube": "2026-12-23T03:15:07.621890+00:00",
   "replan-EP005-youtube": "2026-11-21T16:25:06.085532+00:00",
   "replan-EP007-youtube": "2026-11-21T01:40:08.412328+00:00",
   "stock-bas": "2026-12-22T17:40:11.042278+00:00",
@@ -4563,6 +4565,9 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP122.mp4"
   },
   "EP123": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2026-12-24T20:00:00+00:00",
    "creneau_prevu": "2026-12-24T20:00:00+00:00",
    "envoye_le": "2026-12-23T03:08:35.642050+00:00",
@@ -4593,13 +4598,52 @@
     }
    },
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "13 years of development for this 💀 #gta6 #shorts",
    "valide_le": "2026-12-23T03:08:35.642083+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP123.mp4"
+  },
+  "EP124": {
+   "creneau": "2026-12-25T00:00:00+00:00",
+   "creneau_prevu": "2026-12-25T00:00:00+00:00",
+   "envoye_le": "2026-12-23T03:15:02.919912+00:00",
+   "message_id": 542,
+   "meta": {
+    "hashtags": [
+     "#gta6",
+     "#gtavi",
+     "#glitch",
+     "#gaming",
+     "#shorts"
+    ],
+    "id": "EP124",
+    "legende": "This is why I love GTA 6 glitches 💀\n\nWhat's the first thing you did (or will do) in GTA 6? 👇\n\nNew GTA 6 glitches and crazy moments every day. Follow so you don't miss the next one 🐊",
+    "miniature_s": 1.0,
+    "test": false,
+    "titre": "This is why I love GTA 6 glitches 💀 #gta6 #shorts",
+    "youtube_description": "This is why I love GTA 6 glitches.\n\nWhat's the first thing you did (or will do) in GTA 6? 👇\n\nNew GTA 6 glitches and crazy moments every day."
+   },
+   "programme": {
+    "instagram": {
+     "id": "6b2b3cbcc966e5f43c0321c9",
+     "message": "programmé pour 2026-12-25T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2b3cbac966e5f43c0320f4",
+     "message": "programmé pour 2026-12-25T00:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
+   "statut": "valide",
+   "test": false,
+   "titre": "This is why I love GTA 6 glitches 💀 #gta6 #shorts",
+   "valide_le": "2026-12-23T03:15:02.919948+00:00",
+   "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP124.mp4"
   }
  },
  "offset": 0,
