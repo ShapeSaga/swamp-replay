@@ -21,6 +21,7 @@
   "pub-EP106-instagram": "2026-12-18T20:00:37.229955+00:00",
   "pub-EP106-youtube": "2026-12-18T20:00:35.792216+00:00",
   "pub-EP108-youtube": "2026-12-19T20:00:27.005914+00:00",
+  "pub-EP123-youtube": "2026-12-23T03:08:39.189898+00:00",
   "replan-EP005-youtube": "2026-11-21T16:25:06.085532+00:00",
   "replan-EP007-youtube": "2026-11-21T01:40:08.412328+00:00",
   "stock-bas": "2026-12-22T17:40:11.042278+00:00",
@@ -4560,6 +4561,45 @@
    "titre": "13 years of development for this 💀 #gta6 #shorts",
    "valide_le": "2026-12-22T23:12:45.785672+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP122.mp4"
+  },
+  "EP123": {
+   "creneau": "2026-12-24T20:00:00+00:00",
+   "creneau_prevu": "2026-12-24T20:00:00+00:00",
+   "envoye_le": "2026-12-23T03:08:35.642050+00:00",
+   "message_id": 538,
+   "meta": {
+    "hashtags": [
+     "#gta6",
+     "#gtavi",
+     "#glitch",
+     "#gaming",
+     "#shorts"
+    ],
+    "id": "EP123",
+    "legende": "13 years of development for this 💀\n\nHot take: the glitches are the best part of GTA 6. Agree or disagree? 👇\n\nNew GTA 6 glitches and crazy moments every day. Follow so you don't miss the next one 🐊",
+    "miniature_s": 1.0,
+    "test": false,
+    "titre": "13 years of development for this 💀 #gta6 #shorts",
+    "youtube_description": "13 years of development for this.\n\nHot take: the glitches are the best part of GTA 6. Agree or disagree? 👇\n\nNew GTA 6 glitches and crazy moments every day."
+   },
+   "programme": {
+    "instagram": {
+     "id": "6b2b3b37a7f3c17585b316dd",
+     "message": "programmé pour 2026-12-24T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2b3b36e4cc67a486dfde31",
+     "message": "programmé pour 2026-12-24T20:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
+   "statut": "valide",
+   "test": false,
+   "titre": "13 years of development for this 💀 #gta6 #shorts",
+   "valide_le": "2026-12-23T03:08:35.642083+00:00",
+   "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP123.mp4"
   }
  },
  "offset": 0,
