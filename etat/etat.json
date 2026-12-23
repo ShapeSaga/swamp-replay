@@ -24,6 +24,7 @@
   "pub-EP106-instagram": "2026-12-18T20:00:37.229955+00:00",
   "pub-EP106-youtube": "2026-12-18T20:00:35.792216+00:00",
   "pub-EP108-youtube": "2026-12-19T20:00:27.005914+00:00",
+  "pub-EP121-youtube": "2026-12-23T20:00:41.445871+00:00",
   "pub-EP123-youtube": "2026-12-23T03:08:39.189898+00:00",
   "pub-EP124-youtube": "2026-12-23T03:15:07.621890+00:00",
   "pub-EP125-youtube": "2026-12-23T03:20:55.746809+00:00",
@@ -2977,6 +2978,7 @@
     "titre": "GTA 6 is broken in the best way 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 is broken in the best way.\n\nWhat should the next compilation be: police chases, ragdoll fails, car physics, NPC chaos? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b19b5abb612582ec31e9c19",
@@ -4521,6 +4523,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP120.mp4"
   },
   "EP121": {
+   "creneau": "2026-12-27T20:00:00+00:00",
    "creneau_prevu": "2026-12-27T20:00:00+00:00",
    "envoye_le": "2026-12-21T13:28:56.906648+00:00",
    "message_id": 524,
@@ -4539,8 +4542,20 @@
     "titre": "GTA 6 bugs you have to see 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 bugs you have to see.\n\nWhich clip made you laugh the most? First, second, third… go 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b2c286dc060091c44852ec1",
+     "message": "programmé pour 2026-12-27T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2c2865c060091c44852880",
+     "message": "programmé pour 2026-12-27T20:00:00.000Z"
+    }
+   },
    "rappel": true,
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
    "test": false,
    "titre": "GTA 6 bugs you have to see 💀 #gta6 #shorts",
