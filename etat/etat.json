@@ -10,6 +10,7 @@
   "abandon-EP108-youtube": "2026-12-19T20:19:41.643118+00:00",
   "abandon-EP123-youtube": "2026-12-23T03:15:05.927170+00:00",
   "abandon-EP124-youtube": "2026-12-23T03:20:54.255355+00:00",
+  "abandon-EP125-youtube": "2026-12-23T03:30:25.545605+00:00",
   "decale-EP011": "2026-11-21T01:40:11.174452+00:00",
   "file-instagram": "2026-12-16T00:00:34.692024+00:00",
   "file-tiktok": "2026-12-16T00:00:28.794414+00:00",
@@ -4652,6 +4653,9 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP124.mp4"
   },
   "EP125": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2026-12-26T20:00:00+00:00",
    "creneau_prevu": "2026-12-26T20:00:00+00:00",
    "envoye_le": "2026-12-23T03:20:52.328320+00:00",
@@ -4682,9 +4686,9 @@
     }
    },
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "Rockstar please patch this 💀 #gta6 #shorts",
    "valide_le": "2026-12-23T03:20:52.328368+00:00",
