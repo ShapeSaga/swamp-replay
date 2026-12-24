@@ -29,6 +29,7 @@
   "pub-EP123-youtube": "2026-12-23T03:08:39.189898+00:00",
   "pub-EP124-youtube": "2026-12-23T03:15:07.621890+00:00",
   "pub-EP125-youtube": "2026-12-23T03:20:55.746809+00:00",
+  "pub-EP127-youtube": "2026-12-24T20:00:26.313183+00:00",
   "replan-EP005-youtube": "2026-11-21T16:25:06.085532+00:00",
   "replan-EP007-youtube": "2026-11-21T01:40:08.412328+00:00",
   "stock-bas": "2026-12-23T05:40:18.478099+00:00",
@@ -4783,6 +4784,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP126.mp4"
   },
   "EP127": {
+   "creneau": "2026-12-28T20:00:00+00:00",
    "creneau_prevu": "2026-12-28T20:00:00+00:00",
    "envoye_le": "2026-12-23T13:12:39.647191+00:00",
    "message_id": 561,
@@ -4801,7 +4803,19 @@
     "titre": "The funniest GTA 6 bugs so far 💀 #gta6 #shorts",
     "youtube_description": "The funniest GTA 6 bugs so far.\n\nWhich clip made you laugh the most? First, second, third… go 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b2d79dc799bc4be8f376000",
+     "message": "programmé pour 2026-12-28T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2d79d5780f48bf2a7f0e6c",
+     "message": "programmé pour 2026-12-28T20:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
    "test": false,
    "titre": "The funniest GTA 6 bugs so far 💀 #gta6 #shorts",
