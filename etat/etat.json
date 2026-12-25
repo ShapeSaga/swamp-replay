@@ -31,6 +31,7 @@
   "pub-EP124-youtube": "2026-12-23T03:15:07.621890+00:00",
   "pub-EP125-youtube": "2026-12-23T03:20:55.746809+00:00",
   "pub-EP127-youtube": "2026-12-24T20:00:26.313183+00:00",
+  "pub-EP129-youtube": "2026-12-25T20:00:24.930172+00:00",
   "replan-EP005-youtube": "2026-11-21T16:25:06.085532+00:00",
   "replan-EP007-youtube": "2026-11-21T01:40:08.412328+00:00",
   "stock-bas": "2026-12-23T05:40:18.478099+00:00",
@@ -4875,6 +4876,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP128.mp4"
   },
   "EP129": {
+   "creneau": "2026-12-29T20:00:00+00:00",
    "creneau_prevu": "2026-12-29T20:00:00+00:00",
    "envoye_le": "2026-12-23T13:25:51.500652+00:00",
    "message_id": 567,
@@ -4893,7 +4895,19 @@
     "titre": "Leonida has some serious physics problems 💀 #gta6 #shorts",
     "youtube_description": "Leonida has some serious physics problems.\n\nWhich clip made you laugh the most? First, second, third… go 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b2ecb5bb240e18b87a4090e",
+     "message": "programmé pour 2026-12-29T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2ecb55b240e18b87a3fc51",
+     "message": "programmé pour 2026-12-29T20:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
    "test": false,
    "titre": "Leonida has some serious physics problems 💀 #gta6 #shorts",
