@@ -13,6 +13,7 @@
   "abandon-EP124-youtube": "2026-12-23T03:20:54.255355+00:00",
   "abandon-EP125-youtube": "2026-12-23T03:30:25.545605+00:00",
   "abandon-EP127-youtube": "2026-12-24T20:20:19.669217+00:00",
+  "abandon-EP129-youtube": "2026-12-25T20:20:15.863292+00:00",
   "decale-EP011": "2026-11-21T01:40:11.174452+00:00",
   "file-instagram": "2026-12-16T00:00:34.692024+00:00",
   "file-tiktok": "2026-12-16T00:00:28.794414+00:00",
@@ -4876,6 +4877,9 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP128.mp4"
   },
   "EP129": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2026-12-29T20:00:00+00:00",
    "creneau_prevu": "2026-12-29T20:00:00+00:00",
    "envoye_le": "2026-12-23T13:25:51.500652+00:00",
@@ -4906,9 +4910,9 @@
     }
    },
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "Leonida has some serious physics problems 💀 #gta6 #shorts",
    "valide_le": "2026-12-23T13:25:51.500689+00:00",
