@@ -5275,6 +5275,45 @@
    "titre": "He checked his phone in front of a tiger 💀 #gta6 #shorts",
    "valide_le": "2026-12-26T01:57:05.279397+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP147.mp4"
+  },
+  "EP148": {
+   "abandon": {
+    "youtube": true
+   },
+   "creneau": "2026-12-26T20:00:00+00:00",
+   "creneau_prevu": "2026-12-26T20:00:00+00:00",
+   "envoye_le": "2026-12-26T11:27:06.740430+00:00",
+   "message_id": 633,
+   "meta": {
+    "hashtags": [
+     "#gta6",
+     "#gtavi",
+     "#glitch",
+     "#gaming",
+     "#shorts"
+    ],
+    "id": "EP148",
+    "legende": "Watch where she lands 😳\n\nWhere do you think that truck is going? 👇\n\nNew GTA 6 stories every day. Follow so you don't miss the next one 🐊",
+    "miniature_s": 1.0,
+    "test": false,
+    "titre": "Watch where she lands 😳 #gta6 #shorts",
+    "youtube_description": "One quad, one truck, and a landing nobody can explain.\n\nWhere do you think that truck is going? 👇\n\nNew GTA 6 stories every day."
+   },
+   "programme": {
+    "instagram": {
+     "id": "6b2fa48eb240e18b87e88ad7",
+     "message": "programmé pour 2026-12-26T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2fa48d3b7750b7eaf59161",
+     "message": "programmé pour 2026-12-26T20:00:00.000Z"
+    }
+   },
+   "statut": "programme",
+   "test": false,
+   "titre": "Watch where she lands 😳 #gta6 #shorts",
+   "valide_le": "2026-12-26T11:27:06.740465+00:00",
+   "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP148.mp4"
   }
  },
  "offset": 0,
