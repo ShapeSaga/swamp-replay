@@ -5103,6 +5103,46 @@
    "titre": "He just wanted a vacation 😭 #gta6 #shorts",
    "valide_le": "2026-12-26T01:28:21.042303+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP142.mp4"
+  },
+  "EP143": {
+   "creneau": "2026-12-28T00:00:00+00:00",
+   "creneau_prevu": "2026-12-28T00:00:00+00:00",
+   "envoye_le": "2026-12-26T01:32:23.182552+00:00",
+   "message_id": 615,
+   "meta": {
+    "hashtags": [
+     "#gta6",
+     "#gtavi",
+     "#glitch",
+     "#gaming",
+     "#shorts"
+    ],
+    "id": "EP143",
+    "legende": "He really tried round two with a tiger 💀\n\nWhat's the dumbest animal you've picked a fight with in GTA 6? 👇\n\nNew GTA 6 stories every day. Follow so you don't miss the next one 🐊",
+    "miniature_s": 1.0,
+    "test": false,
+    "titre": "He really tried round two with a tiger 💀 #gta6 #shorts",
+    "youtube_description": "The cage was open. That was the only warning he needed.\n\nWhat's the dumbest animal you've picked a fight with in GTA 6? 👇\n\nNew GTA 6 stories every day."
+   },
+   "programme": {
+    "instagram": {
+     "id": "6b2f192a2b0a8710740e071d",
+     "message": "programmé pour 2026-12-28T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b2f192873b72b98a4ea1dc3",
+     "message": "programmé pour 2026-12-28T00:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b2f19293b7750b7eac99b64",
+     "message": "programmé pour 2026-12-28T00:00:00.000Z"
+    }
+   },
+   "statut": "programme",
+   "test": false,
+   "titre": "He really tried round two with a tiger 💀 #gta6 #shorts",
+   "valide_le": "2026-12-26T01:32:23.182586+00:00",
+   "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP143.mp4"
   }
  },
  "offset": 0,
