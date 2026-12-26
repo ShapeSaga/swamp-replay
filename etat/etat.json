@@ -15,7 +15,7 @@
   "abandon-EP127-youtube": "2026-12-24T20:20:19.669217+00:00",
   "abandon-EP129-youtube": "2026-12-25T20:20:15.863292+00:00",
   "decale-EP011": "2026-11-21T01:40:11.174452+00:00",
-  "file-instagram": "2026-12-16T00:00:34.692024+00:00",
+  "file-instagram": "2026-12-26T20:00:24.739844+00:00",
   "file-tiktok": "2026-12-16T00:00:28.794414+00:00",
   "pub-EP011-youtube": "2026-11-21T01:40:12.840173+00:00",
   "pub-EP095-youtube": "2026-12-15T20:10:44.127830+00:00",
@@ -3901,6 +3901,7 @@
     "titre": "Leonida is pure chaos 💀 #gta6 #shorts",
     "youtube_description": "Leonida is pure chaos.\n\nFound a crazier glitch in your game? Tell us what happened, the best ones get featured 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b219ed89f30ec2de90a6c21",
@@ -5437,6 +5438,10 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP151.mp4"
   },
   "EP152": {
+   "abandon": {
+    "youtube": true
+   },
+   "creneau": "2026-12-30T20:00:00+00:00",
    "creneau_prevu": "2026-12-30T20:00:00+00:00",
    "envoye_le": "2026-12-26T11:39:39.677439+00:00",
    "message_id": 653,
@@ -5455,7 +5460,12 @@
     "titre": "His escape plan lasted 3 seconds 💀 #gta6 #shorts",
     "youtube_description": "Cruise ship, open ocean, perfect escape. Almost.\n\nWhat was your worst escape in GTA 6? 👇\n\nNew GTA 6 stories every day."
    },
-   "programme": {},
+   "programme": {
+    "tiktok": {
+     "id": "6b301cd72b0a8710746a02d0",
+     "message": "programmé pour 2026-12-30T20:00:00.000Z"
+    }
+   },
    "statut": "valide",
    "test": false,
    "titre": "His escape plan lasted 3 seconds 💀 #gta6 #shorts",
