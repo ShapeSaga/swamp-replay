@@ -49,6 +49,8 @@ def main(argv=None) -> int:
         o.cycle(); return 0
     if a.commande == "recuperer":
         from .recuperer import places, recuperer
+        from .config import RACINE
+        print("Fichiers recollés :", ", ".join(o.hebergeur.recoller(RACINE / "episodes")) or "aucun")
         vraies, test = places(o)
         print(f"Places : {vraies} créneau(x) libre(s), {test} place(s) de test")
         print("Épisodes récupérés du PC :", ", ".join(recuperer(o.hebergeur, o.etat, vraies, test)) or "aucun")

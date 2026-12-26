@@ -10,6 +10,8 @@ GitHub Actions sont effacées après chaque exécution).
 from __future__ import annotations
 
 import logging
+import re
+import time
 from pathlib import Path
 
 import requests
@@ -20,6 +22,10 @@ log = logging.getLogger(__name__)
 
 API = "https://api.github.com"
 UPLOAD = "https://uploads.github.com"
+
+
+MORCEAU = 700_000
+NOM_MORCEAU = re.compile(r"^(.+)\.m(\d\d)-(\d\d)$")
 
 
 class ErreurHebergement(RuntimeError):
@@ -96,11 +102,63 @@ class HebergeurGitHub:
                 self.supprimer(asset["id"])
         rel = self.release()
         rep = self._req("POST", f"{UPLOAD}/repos/{self.depot}/releases/{rel['id']}/assets",
-                        params={"name": nom}, data=chemin.read_bytes(), timeout=600,
+                        params={"name": nom}, data=chemin.read_bytes(), timeout=1800,
                         headers={"Content-Type": "video/mp4" if nom.endswith(".mp4") else "application/octet-stream"})
         asset = rep.json()
         log.info("Vidéo hébergée : %s (%.1f Mo)", nom, taille / 1e6)
         return {"id": asset["id"], "url": asset["browser_download_url"]}
+
+    def deposer_en_morceaux(self, chemin: str | Path, essais: int = 5) -> None:
+        """Connexion lente : GitHub coupe un envoi au bout de 4 min. Le fichier part en morceaux de 700 Ko
+        (EP001.mp4.m01-07...), recollés sur GitHub par `recoller` ; un morceau raté est renvoyé seul."""
+        chemin = Path(chemin)
+        contenu = chemin.read_bytes()
+        bouts = [contenu[i:i + MORCEAU] for i in range(0, len(contenu), MORCEAU)]
+        if len(bouts) < 2:
+            self.deposer(chemin)
+            return
+        for i, bout in enumerate(bouts, 1):
+            nom = f"{chemin.name}.m{i:02d}-{len(bouts):02d}"
+            tmp = chemin.with_name(nom)
+            tmp.write_bytes(bout)
+            try:
+                for essai in range(essais):
+                    try:
+                        self.deposer(tmp, nom=nom)
+                        break
+                    except ErreurHebergement:
+                        if essai == essais - 1:
+                            raise
+                        time.sleep(5 * (essai + 1))
+            finally:
+                tmp.unlink(missing_ok=True)
+
+    def recoller(self, dossier: str | Path) -> list[str]:
+        """Recolle les fichiers déposés en morceaux (une fois tous les morceaux arrivés), puis efface les morceaux."""
+        groupes: dict[tuple[str, int], dict[int, dict]] = {}
+        for a in self.lister():
+            m = NOM_MORCEAU.match(a["name"])
+            if m and a.get("state", "uploaded") == "uploaded":
+                groupes.setdefault((m.group(1), int(m.group(3))), {})[int(m.group(2))] = a
+        faits = []
+        for (nom, total), bouts in groupes.items():
+            if sorted(bouts) != list(range(1, total + 1)):
+                continue                                  # le PC n'a pas fini
+            entier = Path(dossier) / f"{nom}.recolle"
+            entier.parent.mkdir(parents=True, exist_ok=True)
+            with entier.open("wb") as f:
+                for i in range(1, total + 1):
+                    bout = self.telecharger(bouts[i]["id"], entier.with_suffix(".bout"))
+                    if bout.stat().st_size != bouts[i]["size"]:
+                        raise ErreurHebergement(f"morceau incomplet : {bouts[i]['name']}")
+                    f.write(bout.read_bytes())
+                    bout.unlink()
+            self.deposer(entier, nom=nom)
+            entier.unlink()
+            for a in bouts.values():
+                self.supprimer(a["id"])
+            faits.append(nom)
+        return faits
 
     def telecharger(self, asset_id: int, destination: str | Path) -> Path:
         """Récupère un fichier déposé (fonctionne aussi si le dépôt est privé)."""
