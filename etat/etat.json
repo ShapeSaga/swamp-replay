@@ -4984,8 +4984,8 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP135.mp4"
   },
   "EP136": {
-   "creneau": "2026-12-27T00:00:00+00:00",
-   "creneau_prevu": "2026-12-27T00:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": null,
    "envoye_le": "2026-12-26T00:43:49.663544+00:00",
    "message_id": 599,
    "meta": {
@@ -5003,29 +5003,16 @@
     "titre": "He just wanted a vacation 😭 #gta6 #shorts",
     "youtube_description": "One tourist. One stolen ambulance. Worst vacation ever.\n\nBe honest, are you calling the ambulance or driving it? 👇\n\nNew GTA 6 stories every day.\n\nClip: Champs Network (YouTube)"
    },
-   "programme": {
-    "instagram": {
-     "id": "6b2f0dc820526577bb9183bc",
-     "message": "programmé pour 2026-12-27T00:00:00.000Z"
-    },
-    "tiktok": {
-     "id": "6b2f0dc773b72b98a4e6e202",
-     "message": "programmé pour 2026-12-27T00:00:00.000Z"
-    },
-    "youtube": {
-     "id": "6b2f0dc72b0a8710740a4c6f",
-     "message": "programmé pour 2026-12-27T00:00:00.000Z"
-    }
-   },
-   "statut": "programme",
+   "programme": {},
+   "statut": "refuse",
    "test": false,
    "titre": "He just wanted a vacation 😭 #gta6 #shorts",
    "valide_le": "2026-12-26T00:43:49.663580+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP136.mp4"
   },
   "EP137": {
-   "creneau": "2026-12-28T00:00:00+00:00",
-   "creneau_prevu": "2026-12-28T00:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": null,
    "envoye_le": "2026-12-26T00:56:16.608309+00:00",
    "message_id": 603,
    "meta": {
@@ -5043,29 +5030,16 @@
     "titre": "He really tried round two with a tiger 💀 #gta6 #shorts",
     "youtube_description": "The cage was open. That was the only warning he needed.\n\nWhat's the dumbest animal you've picked a fight with in GTA 6? 👇\n\nNew GTA 6 stories every day.\n\nClip: ConstantDisaster7023 / Zynxize (YouTube)"
    },
-   "programme": {
-    "instagram": {
-     "id": "6b2f10b4b240e18b87bb2b02",
-     "message": "programmé pour 2026-12-28T00:00:00.000Z"
-    },
-    "tiktok": {
-     "id": "6b2f10b29150bd720a78cd0b",
-     "message": "programmé pour 2026-12-28T00:00:00.000Z"
-    },
-    "youtube": {
-     "id": "6b2f10b33b7750b7eac6b7e3",
-     "message": "programmé pour 2026-12-28T00:00:00.000Z"
-    }
-   },
-   "statut": "programme",
+   "programme": {},
+   "statut": "refuse",
    "test": false,
    "titre": "He really tried round two with a tiger 💀 #gta6 #shorts",
    "valide_le": "2026-12-26T00:56:16.608341+00:00",
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP137.mp4"
   },
   "EP138": {
-   "creneau": "2026-12-29T00:00:00+00:00",
-   "creneau_prevu": "2026-12-29T00:00:00+00:00",
+   "creneau": null,
+   "creneau_prevu": null,
    "envoye_le": "2026-12-26T01:01:24.408878+00:00",
    "message_id": 607,
    "meta": {
@@ -5083,21 +5057,8 @@
     "titre": "He only wanted the longest wheelie 💀 #gta6 #shorts",
     "youtube_description": "Perfect balance, clear road, and then gravity remembered him.\n\nHow long can you hold a wheelie before this happens to you? 👇\n\nNew GTA 6 stories every day.\n\nClip: chiblee / Zynxize (YouTube)"
    },
-   "programme": {
-    "instagram": {
-     "id": "6b2f11e720526577bb92ccac",
-     "message": "programmé pour 2026-12-29T00:00:00.000Z"
-    },
-    "tiktok": {
-     "id": "6b2f11e620526577bb92cc8a",
-     "message": "programmé pour 2026-12-29T00:00:00.000Z"
-    },
-    "youtube": {
-     "id": "6b2f11e7b240e18b87bb881a",
-     "message": "programmé pour 2026-12-29T00:00:00.000Z"
-    }
-   },
-   "statut": "programme",
+   "programme": {},
+   "statut": "refuse",
    "test": false,
    "titre": "He only wanted the longest wheelie 💀 #gta6 #shorts",
    "valide_le": "2026-12-26T01:01:24.408916+00:00",
