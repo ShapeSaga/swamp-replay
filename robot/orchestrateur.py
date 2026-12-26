@@ -405,6 +405,9 @@ class Orchestrateur:
                          f" : reprogrammé au {planning.en_clair(datetime.fromisoformat(f['creneau']), self.conf['cadence'])}.")
         date = datetime.fromisoformat(f["creneau"]) if f.get("creneau") else self.maintenant()
         tags = ep.get("hashtags", [])
+        creneaux_yt = self.conf["publication"].get("youtube_creneaux")
+        if creneaux_yt and not test and date.astimezone(ZoneInfo(self.conf["cadence"]["fuseau"])).strftime("%H:%M") not in creneaux_yt:
+            f.setdefault("abandon", {})["youtube"] = True          # YouTube n'accepte qu'une vidéo par jour venant de Buffer : au meilleur créneau
         for plateforme in self.conf["publication"]["plateformes"]:
             if plateforme in f["programme"] or f.get("abandon", {}).get(plateforme):
                 continue

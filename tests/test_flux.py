@@ -82,6 +82,7 @@ def monde(tmp_path):
     from robot.config import charger_config            # version « validation manuelle » (conftest.py)
     conf = charger_config()
     conf["cadence"]["creneaux"] = ["12:00", "20:00"]   # heures supposées par ces tests
+    conf["publication"]["youtube_creneaux"] = None
     o = Orchestrateur(config=conf, secrets=sec, etat=Etat(tmp_path / "etat.json"), session=s,
                       maintenant=lambda: maintenant[0], dossier_episodes=eps)
     return o, s
@@ -135,3 +136,13 @@ def test_pause(monde):
     s.mises_a_jour = [bouton("v", "EP001")]
     o.cycle()
     assert o.etat.episodes["EP001"]["statut"] == "valide" and not s.posts
+
+
+def test_youtube_un_seul_creneau(monde):
+    o, s = monde
+    o.conf["publication"]["youtube_creneaux"] = ["12:00"]     # la vidéo de 20 h ne part que sur TikTok et Instagram
+    o.cycle()
+    s.mises_a_jour = [bouton("v", "EP001")]
+    o.cycle()
+    assert o.etat.episodes["EP001"]["statut"] == PROGRAMME
+    assert set(o.etat.episodes["EP001"]["programme"]) == {"tiktok", "instagram"}

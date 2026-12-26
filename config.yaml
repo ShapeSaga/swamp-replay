@@ -13,7 +13,7 @@ cadence:
   fuseau: "Europe/Paris"
   jours_avance: 7                  # une semaine d avance (demande de Chahine, 20/11)
   avance_min_heures: 3             # jamais d'envoi pour un créneau qui commence dans moins de 3 h
-  creneaux: ["01:00"]              # 26/12 : une seule vidéo racontée par jour (Buffer gratuit = 1 Short YouTube par 24 h) ; avant : 01:00 et 21:00
+  creneaux: ["01:00", "21:00"]     # 26/12 : 2 vidéos racontées par jour (demande de Chahine)
   # 19 h et 15 h à New York (pics US, étude du 20/11 ; avancer d 1 h en mars quand les US changent d heure avant l Europe)
   marge_minutes: 30
 
@@ -27,6 +27,7 @@ publication:
   plateformes: ["tiktok", "youtube", "instagram"]
   publieurs: { tiktok: "buffer", youtube: "buffer", instagram: "buffer" }
   file_a_vider: [EP121, EP122, EP125, EP126, EP127, EP128, EP129, EP130, EP131, EP132, EP134, EP135, EP136, EP137, EP138]   # ancien style + premières racontées avec crédit à l image (Chahine, 26/12)
+  youtube_creneaux: ["01:00"]      # YouTube n accepte qu une vidéo par jour via Buffer : on garde le meilleur créneau
   limite_file_par_canal: 10
   contenu_ia: false                # extraits de streams, pas de contenu IA
   buffer:
