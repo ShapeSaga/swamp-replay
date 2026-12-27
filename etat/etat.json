@@ -3674,6 +3674,7 @@
     "titre": "GTA 6 moments nobody expected 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 moments nobody expected.\n\nHot take: the glitches are the best part of GTA 6. Agree or disagree? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b219ecac91e8ca82243602c",
@@ -5230,6 +5231,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP145.mp4"
   },
   "EP146": {
+   "creneau": "2026-12-31T00:00:00+00:00",
    "creneau_prevu": "2026-12-31T00:00:00+00:00",
    "envoye_le": "2026-12-26T01:49:30.178123+00:00",
    "message_id": 627,
@@ -5248,7 +5250,16 @@
     "titre": "The bridge was broken. He went anyway 😳 #gta6 #shorts",
     "youtube_description": "One old bridge, two giant holes, and a driver with zero brakes.\n\nWould you stay in the truck or jump out? 👇\n\nNew GTA 6 stories every day."
    },
-   "programme": {},
+   "programme": {
+    "tiktok": {
+     "id": "6b30551408ffecf39eb03223",
+     "message": "programmé pour 2026-12-31T00:00:00.000Z"
+    },
+    "youtube": {
+     "id": "6b305517eecc05c0d3ba8db3",
+     "message": "programmé pour 2026-12-31T00:00:00.000Z"
+    }
+   },
    "statut": "valide",
    "test": false,
    "titre": "The bridge was broken. He went anyway 😳 #gta6 #shorts",
