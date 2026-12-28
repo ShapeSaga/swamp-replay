@@ -3584,6 +3584,7 @@
     "titre": "Leonida is pure chaos 💀 #gta6 #shorts",
     "youtube_description": "Leonida is pure chaos.\n\nWhat's the first thing you did (or will do) in GTA 6? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b219ec4c91e8ca822435e2d",
@@ -5565,6 +5566,10 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP153.mp4"
   },
   "EP154": {
+   "abandon": {
+    "youtube": true
+   },
+   "creneau": "2027-01-01T20:00:00+00:00",
    "creneau_prevu": "2027-01-01T20:00:00+00:00",
    "envoye_le": "2026-12-26T11:48:16.069272+00:00",
    "message_id": 659,
@@ -5583,8 +5588,17 @@
     "titre": "He hit the wrong jeep 😭 #gta6 #shorts",
     "youtube_description": "One tiny bump. One driver who never forgets.\n\nHas anyone in GTA 6 ever come back for revenge on you? 👇\n\nNew GTA 6 stories every day."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b32bfe1308dc3a0c640ebec",
+     "message": "programmé pour 2027-01-01T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b32bfda26472f34b87e04f3",
+     "message": "programmé pour 2027-01-01T20:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "He hit the wrong jeep 😭 #gta6 #shorts",
    "valide_le": "2026-12-26T11:48:16.069306+00:00",
