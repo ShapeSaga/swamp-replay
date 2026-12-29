@@ -14,6 +14,7 @@
   "abandon-EP125-youtube": "2026-12-23T03:30:25.545605+00:00",
   "abandon-EP127-youtube": "2026-12-24T20:20:19.669217+00:00",
   "abandon-EP129-youtube": "2026-12-25T20:20:15.863292+00:00",
+  "abandon-EP155-youtube": "2026-12-29T18:00:44.600232+00:00",
   "decale-EP011": "2026-11-21T01:40:11.174452+00:00",
   "file-instagram": "2026-12-27T20:00:49.723686+00:00",
   "file-tiktok": "2026-12-16T00:00:28.794414+00:00",
@@ -5490,6 +5491,10 @@
     }
    },
    "statut": "programme",
+   "story": {
+    "id": "6b33f545ee76f8b08e119f2a",
+    "message": "programmé pour 2026-12-29T21:00:00.000Z"
+   },
    "test": false,
    "titre": "He opened the wrong trunk 🐍 #gta6 #shorts",
    "valide_le": "2026-12-26T11:36:26.432293+00:00",
@@ -5613,6 +5618,9 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP154.mp4"
   },
   "EP155": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2027-01-02T00:00:00+00:00",
    "creneau_prevu": "2027-01-02T00:00:00+00:00",
    "envoye_le": "2026-12-26T11:50:52.569888+00:00",
@@ -5643,9 +5651,9 @@
     }
    },
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "The road sign caught him 😭 #gta6 #shorts",
    "valide_le": "2026-12-26T11:50:52.569926+00:00",
