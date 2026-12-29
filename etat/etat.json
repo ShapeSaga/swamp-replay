@@ -33,6 +33,7 @@
   "pub-EP125-youtube": "2026-12-23T03:20:55.746809+00:00",
   "pub-EP127-youtube": "2026-12-24T20:00:26.313183+00:00",
   "pub-EP129-youtube": "2026-12-25T20:00:24.930172+00:00",
+  "pub-EP155-youtube": "2026-12-29T03:25:30.961223+00:00",
   "replan-EP005-youtube": "2026-11-21T16:25:06.085532+00:00",
   "replan-EP007-youtube": "2026-11-21T01:40:08.412328+00:00",
   "stock-bas": "2026-12-28T18:34:26.808317+00:00",
@@ -3629,6 +3630,7 @@
     "titre": "Leonida has some serious physics problems 💀 #gta6 #shorts",
     "youtube_description": "Leonida has some serious physics problems.\n\nWhat should the next compilation be: police chases, ragdoll fails, car physics, NPC chaos? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b219ec7653045a6cdc465a8",
@@ -4321,6 +4323,7 @@
     "titre": "GTA 6 chaos you have to see 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 chaos you have to see.\n\nWhat's the first thing you did (or will do) in GTA 6? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {},
    "rappel": true,
    "statut": "expire",
@@ -4347,6 +4350,7 @@
     "titre": "The funniest GTA 6 bugs so far 💀 #gta6 #shorts",
     "youtube_description": "The funniest GTA 6 bugs so far.\n\nRate Rockstar's physics from 1 to 10. Be honest 😂\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {},
    "rappel": true,
    "statut": "expire",
@@ -5193,7 +5197,7 @@
      "message": "programmé pour 2026-12-29T00:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "story": {
     "id": "6b32cdea26472f34b883ef91",
     "message": "programmé pour 2026-12-29T01:00:00.000Z"
@@ -5609,6 +5613,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP154.mp4"
   },
   "EP155": {
+   "creneau": "2027-01-02T00:00:00+00:00",
    "creneau_prevu": "2027-01-02T00:00:00+00:00",
    "envoye_le": "2026-12-26T11:50:52.569888+00:00",
    "message_id": 665,
@@ -5627,7 +5632,19 @@
     "titre": "The road sign caught him 😭 #gta6 #shorts",
     "youtube_description": "Great takeoff. Very strange landing.\n\nHow would you get this car down? 👇\n\nNew GTA 6 stories every day."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b33282b7cf40506c8709fae",
+     "message": "programmé pour 2027-01-02T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b33282928d8733306dd363f",
+     "message": "programmé pour 2027-01-02T00:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
    "test": false,
    "titre": "The road sign caught him 😭 #gta6 #shorts",
