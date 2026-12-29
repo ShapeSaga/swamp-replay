@@ -25,7 +25,7 @@ Q_CANAUX = """query Canaux($org: OrganizationId!) {
 }"""
 Q_FILE = """query File($org: OrganizationId!, $canal: ChannelId!) {
   posts(first: 50, input: {organizationId: $org, filter: {status: [scheduled], channelIds: [$canal]}}) {
-    edges { node { id dueAt } }
+    edges { node { id dueAt text } }
   }
 }"""
 Q_STATS = """query Stats($org: OrganizationId!, $canal: ChannelId!) {
@@ -56,6 +56,7 @@ class PublieurBuffer(Publieur):
         self.reglages = self.conf["publication"]["buffer"]
         self._org: str | None = self.reglages.get("organisation_id") or None
         self._canaux: dict[str, dict] | None = None
+        self._file: dict[str, list[dict]] = {}          # posts programmés vus dans Buffer, par réseau
 
     @property
     def limite_file(self) -> int | None:
@@ -122,8 +123,17 @@ class PublieurBuffer(Publieur):
     def places_disponibles(self, plateforme: str) -> int | None:
         canal = self.canal(plateforme)
         data = self.gql(Q_FILE, {"org": self.organisation(), "canal": canal["id"]})
-        occupes = len(data["posts"]["edges"])
-        return max(0, (self.limite_file or 10) - occupes)
+        self._file[plateforme] = [e["node"] for e in data["posts"]["edges"]]
+        return max(0, (self.limite_file or 10) - len(self._file[plateforme]))
+
+    def deja_programme(self, pub: Publication, quand: str) -> str | None:
+        """Post Buffer identique (même réseau, même heure, même première ligne) : évite les doublons du 27/12."""
+        def debut(t): return (t or "").strip().split("\n")[0].strip()
+        if not debut(pub.texte):
+            return None
+        return next((n["id"] for n in self._file.get(pub.plateforme, [])
+                     if n.get("dueAt") and datetime.fromisoformat(n["dueAt"].replace("Z", "+00:00")) == datetime.fromisoformat(quand.replace("Z", "+00:00"))
+                     and debut(n.get("text")) == debut(pub.texte)), None)
 
     def metadonnees(self, pub: Publication) -> dict:
         """Uniquement des champs qui existent dans le schéma Buffer (vérifié sur developers.buffer.com).
@@ -170,6 +180,10 @@ class PublieurBuffer(Publieur):
             "metadata": self.metadonnees(pub),
             "aiAssisted": pub.contenu_ia,
         }
+        deja = None if pub.brouillon or pub.story else self.deja_programme(pub, entree["dueAt"])
+        if deja:
+            log.warning("Buffer : %s déjà programmé sur %s (post %s), pas de doublon", pub.episode_id, pub.plateforme, deja)
+            return Resultat(id_distant=deja, message=f"programmé pour {entree['dueAt']}")
         if pub.brouillon:                       # test : rien ne sera publié
             entree.pop("dueAt"); entree["mode"] = "addToQueue"; entree["saveToDraft"] = True
         res = self.gql(M_CREER, {"input": entree}, tentatives=1)["createPost"]
