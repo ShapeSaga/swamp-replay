@@ -1,0 +1,27 @@
+# Lit les commentaires ou y répond quand le PC dépose demande.json sur la branche « commentaires ».
+name: Commentaires
+on:
+  push:
+    branches: [commentaires]
+    paths: [demande.json]
+permissions:
+  contents: write
+concurrency:
+  group: commentaires
+jobs:
+  traiter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Traiter
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python3 buffer_commentaires.py
+      - name: Rendre le résultat
+        run: |
+          git config user.name "robot-commentaires"
+          git config user.email "robot@users.noreply.github.com"
+          git add resultat.json
+          git commit -qm "résultat" || exit 0
+          git push -q
