@@ -4381,6 +4381,7 @@
     "titre": "Leonida has some serious physics problems 💀 #gta6 #shorts",
     "youtube_description": "Leonida has some serious physics problems.\n\nWhich clip made you laugh the most? First, second, third… go 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {},
    "rappel": true,
    "statut": "expire",
@@ -4407,6 +4408,7 @@
     "titre": "The most insane GTA 6 moments so far 💀 #gta6 #shorts",
     "youtube_description": "The most insane GTA 6 moments so far.\n\nWhat's the first thing you did (or will do) in GTA 6? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {},
    "rappel": true,
    "statut": "expire",
@@ -5245,7 +5247,7 @@
      "message": "programmé pour 2026-12-30T00:00:00.000Z"
     }
    },
-   "statut": "programme",
+   "statut": "publie",
    "story": {
     "id": "6b341f85131484acae2ac315",
     "message": "programmé pour 2026-12-30T01:00:00.000Z"
@@ -5736,7 +5738,7 @@
     }
    },
    "refus": {
-    "youtube": 1
+    "youtube": 2
    },
    "statut": "valide",
    "test": false,
