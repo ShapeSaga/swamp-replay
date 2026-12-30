@@ -15,6 +15,7 @@
   "abandon-EP127-youtube": "2026-12-24T20:20:19.669217+00:00",
   "abandon-EP129-youtube": "2026-12-25T20:20:15.863292+00:00",
   "abandon-EP155-youtube": "2026-12-29T18:00:44.600232+00:00",
+  "abandon-EP157-youtube": "2026-12-30T08:10:19.129603+00:00",
   "decale-EP011": "2026-11-21T01:40:11.174452+00:00",
   "file-instagram": "2026-12-27T20:00:49.723686+00:00",
   "file-tiktok": "2026-12-16T00:00:28.794414+00:00",
@@ -5708,6 +5709,9 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP156.mp4"
   },
   "EP157": {
+   "abandon": {
+    "youtube": true
+   },
    "creneau": "2027-01-03T00:00:00+00:00",
    "creneau_prevu": "2027-01-03T00:00:00+00:00",
    "envoye_le": "2026-12-29T23:04:17.861943+00:00",
@@ -5738,9 +5742,9 @@
     }
    },
    "refus": {
-    "youtube": 2
+    "youtube": 3
    },
-   "statut": "valide",
+   "statut": "programme",
    "test": false,
    "titre": "He only wanted the truck to stop 💀 #gta6 #shorts",
    "valide_le": "2026-12-29T23:04:17.861981+00:00",
