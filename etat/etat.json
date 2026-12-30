@@ -3727,6 +3727,7 @@
     "titre": "Rockstar please patch this 💀 #gta6 #shorts",
     "youtube_description": "Rockstar please patch this.\n\nWhat's the first thing you did (or will do) in GTA 6? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b219ecd62f2d14a9bfe9369",
@@ -5757,6 +5758,10 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP157.mp4"
   },
   "EP158": {
+   "abandon": {
+    "youtube": true
+   },
+   "creneau": "2027-01-03T20:00:00+00:00",
    "creneau_prevu": "2027-01-03T20:00:00+00:00",
    "envoye_le": "2026-12-29T23:11:10.999987+00:00",
    "message_id": 688,
@@ -5775,8 +5780,17 @@
     "titre": "That is not his plane 😳 #gta6 #shorts",
     "youtube_description": "He was late for his flight, so he found another seat. The one in the front.\n\nWould you get on this flight? 👇\n\nNew GTA 6 stories every day."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b3562de1ce30ac4b7169c2d",
+     "message": "programmé pour 2027-01-03T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b3562d8897ea29066afe08b",
+     "message": "programmé pour 2027-01-03T20:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "That is not his plane 😳 #gta6 #shorts",
    "valide_le": "2026-12-29T23:11:11.000023+00:00",
