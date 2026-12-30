@@ -35,6 +35,7 @@
   "pub-EP127-youtube": "2026-12-24T20:00:26.313183+00:00",
   "pub-EP129-youtube": "2026-12-25T20:00:24.930172+00:00",
   "pub-EP155-youtube": "2026-12-29T03:25:30.961223+00:00",
+  "pub-EP157-youtube": "2026-12-30T00:27:37.919706+00:00",
   "replan-EP005-youtube": "2026-11-21T16:25:06.085532+00:00",
   "replan-EP007-youtube": "2026-11-21T01:40:08.412328+00:00",
   "stock-bas": "2026-12-29T11:27:51.017444+00:00",
@@ -3954,6 +3955,7 @@
     "titre": "GTA 6 bugs that made streamers lose it 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 bugs that made streamers lose it.\n\nWhich glitch should Rockstar NEVER patch? Defend it 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b21d6edfbbb7bedbc9937a3",
@@ -5704,6 +5706,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP156.mp4"
   },
   "EP157": {
+   "creneau": "2027-01-03T00:00:00+00:00",
    "creneau_prevu": "2027-01-03T00:00:00+00:00",
    "envoye_le": "2026-12-29T23:04:17.861943+00:00",
    "message_id": 685,
@@ -5722,7 +5725,19 @@
     "titre": "He only wanted the truck to stop 💀 #gta6 #shorts",
     "youtube_description": "A road, a tanker, and forty tons doing a handstand.\n\nHow do you explain this one to the insurance? 👇\n\nNew GTA 6 stories every day."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b344ffa929979eff7850855",
+     "message": "programmé pour 2027-01-03T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b344ff957756705bf83193c",
+     "message": "programmé pour 2027-01-03T00:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
    "test": false,
    "titre": "He only wanted the truck to stop 💀 #gta6 #shorts",
