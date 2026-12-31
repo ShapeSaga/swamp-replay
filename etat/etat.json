@@ -4007,6 +4007,7 @@
     "titre": "Only in GTA 6 💀 #gta6 #shorts",
     "youtube_description": "Only in GTA 6.\n\nFound a crazier glitch in your game? Tell us what happened, the best ones get featured 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b24708dfe56bf747cd388b9",
@@ -5852,6 +5853,10 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP159.mp4"
   },
   "EP160": {
+   "abandon": {
+    "youtube": true
+   },
+   "creneau": "2027-01-04T20:00:00+00:00",
    "creneau_prevu": "2027-01-04T20:00:00+00:00",
    "envoye_le": "2026-12-29T23:19:47.376211+00:00",
    "message_id": 694,
@@ -5870,8 +5875,17 @@
     "titre": "The office got a second floor 😭 #gta6 #shorts",
     "youtube_description": "First day on the job, one giant claw, and an office with no upstairs. Yet.\n\nWhat would you pick up first with this thing? 👇\n\nNew GTA 6 stories every day."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b36b462e2ea5b48367a064f",
+     "message": "programmé pour 2027-01-04T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b36b4581ce30ac4b7a88d85",
+     "message": "programmé pour 2027-01-04T20:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "The office got a second floor 😭 #gta6 #shorts",
    "valide_le": "2026-12-29T23:19:47.376244+00:00",
