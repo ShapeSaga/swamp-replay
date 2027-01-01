@@ -28,6 +28,12 @@ Q_FILE = """query File($org: OrganizationId!, $canal: ChannelId!) {
     edges { node { id dueAt text } }
   }
 }"""
+Q_RECENTS = """query Recents($org: OrganizationId!, $canal: ChannelId!, $depuis: DateTime!) {
+  posts(first: 50, input: {organizationId: $org, sort: [{field: dueAt, direction: desc}],
+        filter: {status: [scheduled, sending, sent, error], channelIds: [$canal], startDate: $depuis}}) {
+    edges { node { id status dueAt text externalLink error { message } } }
+  }
+}"""
 Q_STATS = """query Stats($org: OrganizationId!, $canal: ChannelId!) {
   posts(first: 30, input: {organizationId: $org, filter: {status: [sent], channelIds: [$canal]}}) {
     edges { node { id text dueAt metrics { name value } } }
@@ -126,6 +132,11 @@ class PublieurBuffer(Publieur):
         self._file[plateforme] = [e["node"] for e in data["posts"]["edges"]]
         return max(0, (self.limite_file or 10) - len(self._file[plateforme]))
 
+    def posts_recents(self, plateforme: str, depuis: datetime) -> list[dict]:
+        """Posts programmés, en cours, sortis ou en erreur depuis cette date (robot/sortie.py)."""
+        data = self.gql(Q_RECENTS, {"org": self.organisation(), "canal": self.canal(plateforme)["id"], "depuis": self.date_utc(depuis)})
+        return [e["node"] for e in data["posts"]["edges"] or []]
+
     def deja_programme(self, pub: Publication, quand: str) -> str | None:
         """Post Buffer identique (même réseau, même heure, même première ligne) : évite les doublons du 27/12."""
         def debut(t): return (t or "").strip().split("\n")[0].strip()
@@ -168,7 +179,7 @@ class PublieurBuffer(Publieur):
         au_plus_tot = datetime.now(timezone.utc) + timedelta(minutes=5)
         date = max(pub.date, au_plus_tot)
         video: dict = {"url": pub.video_url}
-        if pub.plateforme in ("tiktok", "instagram") and not pub.story:
+        if pub.plateforme in ("tiktok", "instagram") and not pub.story and not pub.sans_options:
             video["metadata"] = {"thumbnailOffset": int(pub.miniature_ms)}
         entree = {
             "channelId": canal["id"],
@@ -180,7 +191,9 @@ class PublieurBuffer(Publieur):
             "metadata": self.metadonnees(pub),
             "aiAssisted": pub.contenu_ia,
         }
-        deja = None if pub.brouillon or pub.story else self.deja_programme(pub, entree["dueAt"])
+        if not pub.brouillon and pub.plateforme not in self._file:
+            self.places_disponibles(pub.plateforme)     # jamais de création sans avoir lu la file (doublons) ; illisible = prochain passage
+        deja = None if pub.brouillon else self.deja_programme(pub, entree["dueAt"])
         if deja:
             log.warning("Buffer : %s déjà programmé sur %s (post %s), pas de doublon", pub.episode_id, pub.plateforme, deja)
             return Resultat(id_distant=deja, message=f"programmé pour {entree['dueAt']}")

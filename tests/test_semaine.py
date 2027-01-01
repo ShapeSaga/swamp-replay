@@ -140,7 +140,7 @@ def test_instagram_option_payante_reessaye_sans_option():
     from robot.publieurs.base import Publication
     from robot.publieurs.buffer import PublieurBuffer
     b = PublieurBuffer.__new__(PublieurBuffer)
-    b._file = {}
+    b._file = {"instagram": []}            # file lue, vide
     b.canal = lambda p: {"id": "c1"}
     envois = []
 

@@ -39,6 +39,7 @@ class Publication:
     premier_commentaire: str = ""   # Instagram : commentaire publié avec la vidéo (sert de sondage)
     brouillon: bool = False         # True = enregistré en BROUILLON, rien n'est publié (épisodes de test)
     story: bool = False             # Instagram : story « NEW REEL » (pas un Reel)
+    sans_options: bool = False      # nouvel essai après un échec : la vidéo et le texte, sans choix de miniature
 
 
 @dataclass

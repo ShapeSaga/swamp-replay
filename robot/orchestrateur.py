@@ -379,6 +379,16 @@ class Orchestrateur:
             finally:
                 self.etat.sauvegarder()                 # chaque réseau programmé est noté tout de suite
 
+    def publication(self, cle: str, f: dict, ep: dict, plateforme: str, date: datetime) -> Publication:
+        tags, texte = ep.get("hashtags", []), self.legende(ep)
+        if plateforme == "youtube":
+            texte = f"{ep.get('youtube_description') or ep.get('legende', '')}\n\n{' '.join(tags)}".strip()
+        return Publication(cle=f"{cle}-{plateforme}", episode_id=cle, plateforme=plateforme, date=date, texte=texte,
+                           titre=(ep.get("titre") or cle)[:100], hashtags=tags, video_url=f["video_url"],
+                           contenu_ia=bool(self.conf["publication"]["contenu_ia"]), brouillon=bool(f.get("test")),
+                           miniature_ms=int(float(ep.get("miniature_s", 1.5)) * 1000),
+                           premier_commentaire=(ep.get("sondage") or {}).get("commentaire", ""))
+
     def publier_episode(self, cle: str, f: dict, ep: dict) -> None:
         test = bool(f.get("test"))
         if not f.get("video_url"):
@@ -404,7 +414,6 @@ class Orchestrateur:
             self.alerter(f"rate-{cle}", f"{cle} n'a pas pu partir à {planning.en_clair(datetime.fromisoformat(ancien), self.conf['cadence'])}"
                          f" : reprogrammé au {planning.en_clair(datetime.fromisoformat(f['creneau']), self.conf['cadence'])}.")
         date = datetime.fromisoformat(f["creneau"]) if f.get("creneau") else self.maintenant()
-        tags = ep.get("hashtags", [])
         creneaux_yt = self.conf["publication"].get("youtube_creneaux")
         if creneaux_yt and not test and date.astimezone(ZoneInfo(self.conf["cadence"]["fuseau"])).strftime("%H:%M") not in creneaux_yt:
             f.setdefault("abandon", {})["youtube"] = True          # YouTube n'accepte qu'une vidéo par jour venant de Buffer : au meilleur créneau
@@ -412,19 +421,12 @@ class Orchestrateur:
             if plateforme in f["programme"] or f.get("abandon", {}).get(plateforme):
                 continue
             pub = self.publieurs[plateforme]
-            texte = self.legende(ep)
-            if plateforme == "youtube":
-                texte = f"{ep.get('youtube_description') or ep.get('legende', '')}\n\n{' '.join(tags)}".strip()
-            p = Publication(cle=f"{cle}-{plateforme}", episode_id=cle, plateforme=plateforme, date=date, texte=texte,
-                            titre=(ep.get("titre") or cle)[:100], hashtags=tags, video_url=f["video_url"],
-                            contenu_ia=bool(self.conf["publication"]["contenu_ia"]), brouillon=test,
-                            miniature_ms=int(float(ep.get("miniature_s", 1.5)) * 1000),
-                            premier_commentaire=(ep.get("sondage") or {}).get("commentaire", ""))
+            p = self.publication(cle, f, ep, plateforme, date)
             try:
                 place = pub.places_disponibles(plateforme) if not test else None
             except ErreurPublication as exc:
-                log.warning("Places Buffer inconnues (%s) : on essaie quand même", exc)
-                place = None
+                log.warning("File Buffer illisible (%s) : %s attend le prochain passage, pas de doublon", exc, cle)
+                continue
             if place == 0:
                 self.alerter(f"file-{plateforme}", f"File Buffer pleine sur {NOMS[plateforme]} : {cle} attend une place.")
                 continue
@@ -492,6 +494,10 @@ class Orchestrateur:
     def miniatures_youtube(self) -> None:
         from .youtube import MiniaturesYouTube
         MiniaturesYouTube(self).cycle()
+
+    def sorties(self) -> None:
+        from .sortie import controler
+        controler(self)
 
     def menage(self) -> None:
         jours = self.conf["publication"]["hebergement"]["conserver_jours"]
@@ -585,6 +591,6 @@ class Orchestrateur:
                         ("fabrication", self.echecs_fabrication), ("Telegram", self.lire_telegram), ("délais", self.gerer_delais),
                         ("envoi des nouvelles vidéos", self.envoyer_nouveaux),
                         ("publication", self.publier_valides), ("miniatures YouTube", self.miniatures_youtube),
-                        ("ménage", self.menage)):
+                        ("sorties Instagram et TikTok", self.sorties), ("ménage", self.menage)):
             self._etape(nom, fn)
         self.etat.sauvegarder()
