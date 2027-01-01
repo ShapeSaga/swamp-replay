@@ -42,9 +42,25 @@ def debut(texte: str | None) -> str:
     return (texte or "").strip().split("\n")[0].strip()
 
 
+def annuler_relances(orch) -> None:
+    """Retire de Buffer les posts refaits à tort le 01/01 (vidéos déjà sorties)."""
+    for cle, f in sorted(orch.etat.episodes.items()):
+        for p, s in list((f.get("sorties") or {}).items()):
+            if s.get("heure") and s.get("motif") == "absent de Buffer" and not s.get("annule"):
+                try:
+                    orch.publieurs[p].supprimer(f["programme"][p]["id"])
+                    s["annule"] = "retiré"
+                except ErreurPublication as exc:
+                    s["annule"] = str(exc)[:200]
+                log.warning("%s %s : relance annulée (%s)", cle, p, s["annule"])
+                orch.etat.sauvegarder()
+
+
 def controler(orch) -> None:
     if orch.etat.donnees["pause"] or orch.essai:
         return
+    annuler_relances(orch)
+    return                                                    # 01/01 21:45 UTC : suspendu, des vidéos sorties étaient vues « absentes »
     t, memo = orch.maintenant(), orch.etat.donnees.setdefault("sorties_lues", {})
     for p in RESEAUX:
         liste = [(cle, f) for cle, f in sorted(orch.etat.episodes.items()) if a_suivre(f, p, t)]
