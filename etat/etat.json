@@ -5311,7 +5311,9 @@
      "ok": "2027-01-01T22:40:15.500199+00:00"
     },
     "tiktok": {
-     "vues_absente": 1
+     "lien": "https://www.tiktok.com/@swampreplay/video/7725252448406850837",
+     "note": "vu sur le compte",
+     "ok": "2027-01-01T22:45:00+00:00"
     }
    },
    "statut": "publie",
@@ -5364,7 +5366,9 @@
      "ok": "2027-01-01T22:11:49.599865+00:00"
     },
     "tiktok": {
-     "vues_absente": 1
+     "lien": "https://www.tiktok.com/@swampreplay/video/7725623412122471681",
+     "note": "vu sur le compte",
+     "ok": "2027-01-01T22:45:00+00:00"
     }
    },
    "statut": "publie",

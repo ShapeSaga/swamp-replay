@@ -1,11 +1,11 @@
 """Instagram et TikTok : chaque vidéo doit vraiment sortir (Chahine, 01/01/2027). Même fichier dans les 4 robots.
 
-Après l'heure prévue, Buffer est interrogé : « sent » = sortie. En erreur, disparue ou bloquée = le post est refait, encore et
+Après l'heure prévue, Buffer est interrogé : « sent » = sortie. En erreur ou bloquée = le post est refait, encore et
 encore pendant 48 h (30 min, 1 h, 2 h… entre deux essais), dès le 2e essai sans le choix de la miniature (option la plus fragile).
 Un réseau abandonné après des refus de Buffer est repris de la même façon. Jamais de doublon : rien n'est refait sans une lecture
 réussie de Buffer qui montre que la vidéo n'est ni sortie ni en route. Le 01/01, un filtre de date de Buffer rendait une liste vide :
-des vidéos sorties semblaient absentes. Une vidéo n'est donc « absente » que si la liste remonte plus loin qu'elle, et à 2 lectures
-de suite. config.yaml > publication.relancer_sorties: false = on note ce qu'on ferait, sans rien refaire.
+des vidéos sorties semblaient absentes. Une vidéo n'est donc « absente » que si la liste remonte plus loin qu'elle, à 2 lectures
+de suite, et un post que Buffer avait accepté n'est jamais refait pour cette raison (alerte seulement). config.yaml > publication.relancer_sorties: false = on note ce qu'on ferait, sans rien refaire.
 """
 from __future__ import annotations
 
@@ -83,7 +83,8 @@ def verifier(orch, pub, p: str, cle: str, f: dict, posts: list[dict], t: datetim
         s.update(ok=t.isoformat(), lien=post.get("externalLink"))
         s.pop("prochain", None)
         f["programme"][p] = {**(f["programme"].get(p) or {"message": "sorti"}), "id": post["id"]}
-        s.pop("vues_absente", None), s.pop("ferait", None)
+        for k in ("vues_absente", "ferait", "introuvable"):
+            s.pop(k, None)
         (f.get("abandon") or {}).pop(p, None)
         if s.get("essais"):
             orch.bot.envoyer_message(f"✅ {cle} est bien sorti sur {RESEAUX[p]} après {s['essais']} nouvel(s) essai(s).")
@@ -103,6 +104,12 @@ def verifier(orch, pub, p: str, cle: str, f: dict, posts: list[dict], t: datetim
             return                                            # liste vide ou trop courte : elle ne prouve rien
         s["vues_absente"] = s.get("vues_absente", 0) + 1
         if s["vues_absente"] < 2:
+            return
+        if ident:                                             # accepté par Buffer puis introuvable : souvent déjà sorti (Swamp EP146, EP147 TikTok)
+            s["introuvable"] = [[n["id"], n.get("status"), n["dueAt"], debut(n.get("text"))[:60]] for n in posts
+                                if n.get("dueAt") and abs(lire(n["dueAt"]) - prevu) <= timedelta(hours=2)]
+            s["prochain"] = (t + timedelta(hours=6)).isoformat()
+            orch.alerter(f"sortie-{cle}-{p}", f"{cle} : Buffer ne montre plus ce post {RESEAUX[p]}. Je ne le refais pas pour éviter un doublon, regarde s'il est sur le compte.")
             return
     if not orch.conf["publication"].get("relancer_sorties"):
         s["ferait"] = f"refaire ({(post or {}).get('status') or 'absent'})"

@@ -104,16 +104,14 @@ def test_deja_sortie_sous_un_autre_numero():
     assert not m.crees and m.f["sorties"]["instagram"]["ok"]
 
 
-def test_absente_refaite_et_bloquee_refaite():
-    m = Monde(); m.passer(); assert not m.crees                # une seule lecture ne suffit pas
-    m.passer(minutes=26); assert len(m.crees) == 1
+def test_bloquee_refaite():
     m = Monde(); m.post("scheduled"); m.passer(); assert not m.crees
     m.passer(hours=2); assert m.effaces == ["p0"] and len(m.crees) == 1
 
 
 def test_file_illisible_jamais_de_creation():
     """Faille du 01/01 : sans lecture de la file, le robot créait quand même le post (doublon possible)."""
-    m = Monde(); vrai = m.b.gql
+    m = Monde(); m.post("error"); vrai = m.b.gql
 
     def gql(req, v=None, tentatives=3):
         if req == Q_FILE:
@@ -144,3 +142,11 @@ def test_fausse_alerte_du_01_01_reprise_de_zero():
 def test_mode_observation():
     m = Monde(); m.o.conf["publication"]["relancer_sorties"] = False; m.post("error"); m.passer()
     assert not m.crees and "refaire" in m.f["sorties"]["instagram"]["ferait"]
+
+
+def test_accepte_puis_introuvable_jamais_refait():
+    """01/01 : Swamp EP146 et EP147 étaient sur TikTok, mais invisibles dans Buffer."""
+    m = Monde()
+    for _ in range(20):
+        m.passer(hours=1)
+    assert not m.crees and any("ne montre plus" in a for a in m.alertes)
