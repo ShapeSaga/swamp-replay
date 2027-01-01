@@ -39,6 +39,7 @@
   "pub-EP155-youtube": "2026-12-29T03:25:30.961223+00:00",
   "pub-EP157-youtube": "2026-12-30T00:27:37.919706+00:00",
   "pub-EP159-youtube": "2026-12-31T00:00:30.647844+00:00",
+  "pub-EP161-youtube": "2027-01-01T00:00:28.057666+00:00",
   "replan-EP005-youtube": "2026-11-21T16:25:06.085532+00:00",
   "replan-EP007-youtube": "2026-11-21T01:40:08.412328+00:00",
   "stock-bas": "2026-12-31T23:20:13.112804+00:00",
@@ -4052,6 +4053,7 @@
     "titre": "GTA 6 glitches that shouldn't exist 💀 #gta6 #shorts",
     "youtube_description": "GTA 6 glitches that shouldn't exist.\n\nRate Rockstar's physics from 1 to 10. Be honest 😂\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b2477a89ad967ec1edb8c2b",
@@ -5896,6 +5898,7 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP160.mp4"
   },
   "EP161": {
+   "creneau": "2027-01-05T00:00:00+00:00",
    "creneau_prevu": "2027-01-05T00:00:00+00:00",
    "envoye_le": "2026-12-29T23:25:27.131197+00:00",
    "message_id": 697,
@@ -5914,7 +5917,19 @@
     "titre": "She should have stayed in the car ✈️ #gta6 #shorts",
     "youtube_description": "A quiet field, a little red plane, and somebody who did not move.\n\nLeft, right, or just stand there? 👇\n\nNew GTA 6 stories every day."
    },
-   "programme": {},
+   "programme": {
+    "instagram": {
+     "id": "6b36ec9f1ce30ac4b7bef57e",
+     "message": "programmé pour 2027-01-05T00:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b36ec952d966fc1e375fca7",
+     "message": "programmé pour 2027-01-05T00:00:00.000Z"
+    }
+   },
+   "refus": {
+    "youtube": 1
+   },
    "statut": "valide",
    "test": false,
    "titre": "She should have stayed in the car ✈️ #gta6 #shorts",
