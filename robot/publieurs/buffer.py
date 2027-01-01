@@ -28,9 +28,9 @@ Q_FILE = """query File($org: OrganizationId!, $canal: ChannelId!) {
     edges { node { id dueAt text } }
   }
 }"""
-Q_RECENTS = """query Recents($org: OrganizationId!, $canal: ChannelId!, $depuis: DateTime!) {
+Q_RECENTS = """query Recents($org: OrganizationId!, $canal: ChannelId!) {
   posts(first: 50, input: {organizationId: $org, sort: [{field: dueAt, direction: desc}],
-        filter: {status: [scheduled, sending, sent, error], channelIds: [$canal], startDate: $depuis}}) {
+        filter: {status: [scheduled, sending, sent, error], channelIds: [$canal]}}) {
     edges { node { id status dueAt text externalLink error { message } } }
   }
 }"""
@@ -132,9 +132,10 @@ class PublieurBuffer(Publieur):
         self._file[plateforme] = [e["node"] for e in data["posts"]["edges"]]
         return max(0, (self.limite_file or 10) - len(self._file[plateforme]))
 
-    def posts_recents(self, plateforme: str, depuis: datetime) -> list[dict]:
-        """Posts programmés, en cours, sortis ou en erreur depuis cette date (robot/sortie.py)."""
-        data = self.gql(Q_RECENTS, {"org": self.organisation(), "canal": self.canal(plateforme)["id"], "depuis": self.date_utc(depuis)})
+    def posts_recents(self, plateforme: str) -> list[dict]:
+        """Les 50 derniers posts : programmés, en cours, sortis ou en erreur (robot/sortie.py). Pas de filtre « startDate » :
+        il rend une liste vide sans erreur (01/01)."""
+        data = self.gql(Q_RECENTS, {"org": self.organisation(), "canal": self.canal(plateforme)["id"]})
         return [e["node"] for e in data["posts"]["edges"] or []]
 
     def deja_programme(self, pub: Publication, quand: str) -> str | None:

@@ -18,9 +18,10 @@ class Monde:
     """Un faux Buffer, et un robot dont on avance l'horloge."""
 
     def __init__(self, **fiche):
-        self.t, self.posts, self.crees, self.effaces, self.alertes, self.panne, self.refus = T0 + timedelta(minutes=30), [], [], [], [], False, False
+        self.t, self.crees, self.effaces, self.alertes, self.panne, self.refus = T0 + timedelta(minutes=31), [], [], [], False, False
+        self.posts = [{"id": "vieux", "status": "sent", "dueAt": iso(T0 - timedelta(days=4)), "text": "Autre"}]
         b = self.b = PublieurBuffer.__new__(PublieurBuffer)
-        b.conf, b.essai, b.reglages, b._org, b._file = {"publication": {"limite_file_par_canal": 10, "contenu_ia": False}}, False, {}, "o", {}
+        b.conf, b.essai, b.reglages, b._org, b._file = {"publication": {"limite_file_par_canal": 10, "contenu_ia": False, "relancer_sorties": True}}, False, {}, "o", {}
         b._canaux = {"instagram": {"id": "instagram"}, "tiktok": {"id": "tiktok"}}
         b.gql = self.gql
         self.f = {"statut": "programme", "creneau": T0.isoformat(), "video_url": "https://x/EP1.mp4",
@@ -69,7 +70,7 @@ def test_erreur_refaite_puis_confirmee():
     m = Monde(); m.post("error", error={"message": "media error"}); m.passer()
     assert len(m.crees) == 1 and m.effaces == ["p0"] and m.f["programme"]["instagram"]["id"] == "n1"
     assert "metadata" in m.crees[0]["assets"][0]["video"]
-    m.passer(minutes=26); assert len(m.crees) == 1             # en route : pas de doublon
+    m.passer(minutes=41); assert len(m.crees) == 1             # en route : pas de doublon
     m.posts[-1]["status"] = "sent"; m.passer(minutes=26)
     assert m.f["sorties"]["instagram"]["ok"] and len(m.crees) == 1
 
@@ -87,7 +88,7 @@ def test_echecs_repetes_sans_miniature_et_jamais_abandonne():
 
 
 def test_reseau_abandonne_repris_a_son_heure():
-    m = Monde(programme={}, abandon={"instagram": True}); m.t = T0 - timedelta(hours=5); m.passer()
+    m = Monde(programme={}, abandon={"instagram": True}); m.t = T0 - timedelta(hours=5); m.passer(); m.passer(minutes=26)
     assert m.crees[0]["dueAt"] == iso(T0) and "instagram" not in m.f["abandon"]
     m.passer(hours=1); assert len(m.crees) == 1
 
@@ -99,12 +100,13 @@ def test_dans_le_doute_rien_n_est_refait(panne, statut):
 
 
 def test_deja_sortie_sous_un_autre_numero():
-    m = Monde(); m.post("error"); m.posts.append(dict(m.posts[0], id="autre", status="sent")); m.passer()
+    m = Monde(); m.post("error"); m.posts.append(dict(m.posts[-1], id="autre", status="sent")); m.passer()
     assert not m.crees and m.f["sorties"]["instagram"]["ok"]
 
 
 def test_absente_refaite_et_bloquee_refaite():
-    m = Monde(); m.passer(); assert len(m.crees) == 1
+    m = Monde(); m.passer(); assert not m.crees                # une seule lecture ne suffit pas
+    m.passer(minutes=26); assert len(m.crees) == 1
     m = Monde(); m.post("scheduled"); m.passer(); assert not m.crees
     m.passer(hours=2); assert m.effaces == ["p0"] and len(m.crees) == 1
 
@@ -122,3 +124,23 @@ def test_file_illisible_jamais_de_creation():
     with pytest.raises(ErreurPublication):
         m.b._programmer(p)
     assert not m.crees
+
+
+def test_liste_vide_ou_trop_courte_ne_prouve_rien():
+    """01/01 : Buffer rendait une liste vide, 7 vidéos déjà sorties ont failli repartir."""
+    for posts in ([], [{"id": "r", "status": "sent", "dueAt": iso(T0 + timedelta(minutes=5)), "text": "Autre"}]):
+        m = Monde(); m.posts = posts
+        for _ in range(6):
+            m.passer(minutes=30)
+        assert not m.crees and any("incomplète" in a for a in m.alertes)
+
+
+def test_fausse_alerte_du_01_01_reprise_de_zero():
+    m = Monde(sorties={"instagram": {"essais": 1, "heure": iso(T0 + timedelta(hours=2)), "motif": "absent de Buffer", "annule": "retiré"}})
+    m.f["programme"]["instagram"]["id"] = "efface"; m.post("sent", externalLink="l"); m.passer(hours=3)
+    assert m.f["sorties"]["instagram"]["ok"] and m.f["programme"]["instagram"]["id"] == "p0" and not m.crees
+
+
+def test_mode_observation():
+    m = Monde(); m.o.conf["publication"]["relancer_sorties"] = False; m.post("error"); m.passer()
+    assert not m.crees and "refaire" in m.f["sorties"]["instagram"]["ferait"]
