@@ -5293,7 +5293,7 @@
    },
    "programme": {
     "instagram": {
-     "id": "6b381d48bb0f54f22da9d9a6",
+     "id": "6b30576937f76de5f0b0299b",
      "message": "programmé pour 2027-01-01T21:50:23.000Z"
     },
     "tiktok": {
@@ -5307,18 +5307,11 @@
    },
    "sorties": {
     "instagram": {
-     "annule": "retiré",
-     "essais": 1,
-     "heure": "2027-01-01T21:50:23.450169+00:00",
-     "motif": "absent de Buffer",
-     "prochain": "2027-01-01T22:10:23.450169+00:00"
+     "lien": "https://www.instagram.com/reel/Dhl55VMBq_O/",
+     "ok": "2027-01-01T22:40:15.500199+00:00"
     },
     "tiktok": {
-     "annule": "retiré",
-     "essais": 1,
-     "heure": "2027-01-01T21:50:23.450169+00:00",
-     "motif": "absent de Buffer",
-     "prochain": "2027-01-01T22:10:23.450169+00:00"
+     "vues_absente": 1
     }
    },
    "statut": "publie",
@@ -5371,11 +5364,7 @@
      "ok": "2027-01-01T22:11:49.599865+00:00"
     },
     "tiktok": {
-     "annule": "retiré",
-     "essais": 1,
-     "heure": "2027-01-01T21:50:23.450169+00:00",
-     "motif": "absent de Buffer",
-     "prochain": "2027-01-01T22:10:23.450169+00:00"
+     "vues_absente": 1
     }
    },
    "statut": "publie",
@@ -6042,7 +6031,7 @@
  "pause": false,
  "relais_a_confirmer": [],
  "sorties_lues": {
-  "instagram": "2027-01-01T22:11:49.599865+00:00",
-  "tiktok": "2027-01-01T22:11:49.599865+00:00"
+  "instagram": "2027-01-01T22:40:15.500199+00:00",
+  "tiktok": "2027-01-01T22:40:15.500199+00:00"
  }
 }
