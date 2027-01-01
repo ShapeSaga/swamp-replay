@@ -4103,6 +4103,7 @@
     "titre": "Leonida is pure chaos 💀 #gta6 #shorts",
     "youtube_description": "Leonida is pure chaos.\n\nHot take: the glitches are the best part of GTA 6. Agree or disagree? 👇\n\nNew GTA 6 glitches and crazy moments every day."
    },
+   "nettoye": true,
    "programme": {
     "instagram": {
      "id": "6b25933354df89886e5d8caa",
@@ -5945,6 +5946,10 @@
    "video_url": "https://github.com/ShapeSaga/swamp-replay/releases/download/videos/EP161.mp4"
   },
   "EP162": {
+   "abandon": {
+    "youtube": true
+   },
+   "creneau": "2027-01-05T20:00:00+00:00",
    "creneau_prevu": "2027-01-05T20:00:00+00:00",
    "envoye_le": "2026-12-29T23:38:19.443186+00:00",
    "message_id": 700,
@@ -5963,8 +5968,17 @@
     "titre": "There were two cows 😭 #gta6 #shorts",
     "youtube_description": "He only wanted to say hi. The cows had a plan.\n\nWhich animal got you the worst in GTA 6? 👇\n\nNew GTA 6 stories every day."
    },
-   "programme": {},
-   "statut": "valide",
+   "programme": {
+    "instagram": {
+     "id": "6b3805e95871fb99d599c4c8",
+     "message": "programmé pour 2027-01-05T20:00:00.000Z"
+    },
+    "tiktok": {
+     "id": "6b3805e55871fb99d599bd77",
+     "message": "programmé pour 2027-01-05T20:00:00.000Z"
+    }
+   },
+   "statut": "programme",
    "test": false,
    "titre": "There were two cows 😭 #gta6 #shorts",
    "valide_le": "2026-12-29T23:38:19.443218+00:00",
