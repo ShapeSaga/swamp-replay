@@ -5739,6 +5739,16 @@
    "refus": {
     "youtube": 3
    },
+   "sorties": {
+    "instagram": {
+     "lien": "https://www.instagram.com/reel/DhrDITMJVG3/",
+     "ok": "2027-01-02T00:30:20.748442+00:00"
+    },
+    "tiktok": {
+     "lien": "https://tiktok.com/@swampreplay/video/7725994447909014785",
+     "ok": "2027-01-02T00:30:20.748442+00:00"
+    }
+   },
    "statut": "programme",
    "story": {
     "id": "6b3813ea5491fab3505a5979",
@@ -6036,7 +6046,7 @@
  "pause": false,
  "relais_a_confirmer": [],
  "sorties_lues": {
-  "instagram": "2027-01-01T22:40:15.500199+00:00",
-  "tiktok": "2027-01-01T22:40:15.500199+00:00"
+  "instagram": "2027-01-02T00:30:20.748442+00:00",
+  "tiktok": "2027-01-02T00:30:20.748442+00:00"
  }
 }
